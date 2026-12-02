@@ -1,0 +1,6 @@
+.env
+node_modules/
+dist/
+.DS_Store
+# cached third-party pages (copyrighted text); rebuild with npm run fetch-data
+data/raw/

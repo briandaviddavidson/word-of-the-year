@@ -1,0 +1,25 @@
+{
+  "name": "word-of-the-year",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data story: every Oxford Word of the Year and the words it beat",
+  "type": "module",
+  "scripts": {
+    "fetch-data": "node scripts/fetch-data.mjs",
+    "transform": "node scripts/transform.mjs",
+    "findings": "node scripts/findings.mjs",
+    "data": "npm run transform && npm run findings",
+    "dev": "vite",
+    "build": "npm run data && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6"
+  },
+  "dependencies": {
+    "@fontsource-variable/libre-franklin": "^5.3.0",
+    "@fontsource-variable/source-serif-4": "^5.3.1",
+    "@observablehq/plot": "^0.6.19",
+    "d3": "^7.9.2"
+  }
+}

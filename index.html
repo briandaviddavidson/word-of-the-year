@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defining the Year: every Oxford Word of the Year</title>
+<meta name="description" content="A data story about every Oxford Word of the Year and the words it beat.">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">Oxford Word of the Year · <span id="span"></span></p>
+  <h1 id="headword"></h1>
+  <p class="dek" id="dek"></p>
+</header>
+<main>
+  <section class="chart" aria-labelledby="t1">
+    <h2 id="t1"></h2>
+    <p class="caption" id="c1"></p>
+    <p class="legend"><span><i class="win">★</i> Winner</span><span><i class="short"></i> Also shortlisted</span><span><i class="line"></i> Linear trend</span></p>
+    <div class="plot" id="p1"></div>
+    <div class="picker"><label for="year">Read a year’s list</label> <select id="year"></select></div>
+    <div id="detail" aria-live="polite"></div>
+    <p class="note" id="n1"></p>
+    <p class="source">Source: Oxford University Press announcements (corp.oup.com, OUPblog, Oxford Languages and Internet Archive copies). Winners cross-checked against Wikipedia.</p>
+    <details class="table"><summary>Table of every list</summary><div id="table1"></div></details>
+  </section>
+</main>
+<footer>An independent project, not affiliated with Oxford University Press.</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

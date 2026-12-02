@@ -1,0 +1,161 @@
+{
+ "generated": "2026-12-02",
+ "firstYear": 2004,
+ "latestYear": 2026,
+ "latestWinners": [
+  "slopaganda"
+ ],
+ "yearsCovered": 23,
+ "yearsWithoutWinner": [
+  2020
+ ],
+ "splitYears": [
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2012
+ ],
+ "distinctWinners": 29,
+ "distinctWords": 213,
+ "field": {
+  "byYear": [
+   {
+    "year": 2005,
+    "edition": "US",
+    "size": 12
+   },
+   {
+    "year": 2006,
+    "edition": "US",
+    "size": 10
+   },
+   {
+    "year": 2007,
+    "edition": "US",
+    "size": 12
+   },
+   {
+    "year": 2008,
+    "edition": "US",
+    "size": 14
+   },
+   {
+    "year": 2009,
+    "edition": "US",
+    "size": 19
+   },
+   {
+    "year": 2010,
+    "edition": "UK",
+    "size": 13
+   },
+   {
+    "year": 2011,
+    "edition": "US",
+    "size": 11
+   },
+   {
+    "year": 2012,
+    "edition": "US",
+    "size": 8
+   },
+   {
+    "year": 2013,
+    "edition": "Joint",
+    "size": 8
+   },
+   {
+    "year": 2014,
+    "edition": "Joint",
+    "size": 7
+   },
+   {
+    "year": 2015,
+    "edition": "Joint",
+    "size": 9
+   },
+   {
+    "year": 2016,
+    "edition": "Joint",
+    "size": 10
+   },
+   {
+    "year": 2017,
+    "edition": "Joint",
+    "size": 9
+   },
+   {
+    "year": 2018,
+    "edition": "Joint",
+    "size": 9
+   },
+   {
+    "year": 2019,
+    "edition": "Joint",
+    "size": 11
+   },
+   {
+    "year": 2022,
+    "edition": "Joint",
+    "size": 3
+   },
+   {
+    "year": 2023,
+    "edition": "Joint",
+    "size": 8
+   },
+   {
+    "year": 2024,
+    "edition": "Joint",
+    "size": 6
+   },
+   {
+    "year": 2025,
+    "edition": "Joint",
+    "size": 3
+   },
+   {
+    "year": 2026,
+    "edition": "Joint",
+    "size": 4
+   }
+  ],
+  "excludedYears": [
+   2004,
+   2020,
+   2021
+  ],
+  "early": {
+   "from": 2005,
+   "to": 2010,
+   "years": 6,
+   "mean": 13.3
+  },
+  "recent": {
+   "from": 2022,
+   "to": 2026,
+   "years": 5,
+   "mean": 4.8
+  },
+  "max": {
+   "year": 2009,
+   "edition": "US",
+   "size": 19
+  },
+  "min": {
+   "size": 3,
+   "years": [
+    2022,
+    2025
+   ]
+  },
+  "trend": {
+   "slopePerDecade": -4.4,
+   "intercept": 888.1313253012048,
+   "slope": -0.43614457831325304
+  }
+ }
+}

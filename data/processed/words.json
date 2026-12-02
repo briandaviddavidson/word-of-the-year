@@ -1,0 +1,2095 @@
+{
+ "words": [
+  {
+   "year": 2004,
+   "edition": "UK",
+   "term": "chav",
+   "status": "winner",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "podcast",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "bird flu",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "ICE",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "IDP",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "IED",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "lifehack",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "persistent vegetative state",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "reggaeton",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "rootkit",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "squick",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "sudoku",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "term": "trans fat",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+  },
+  {
+   "year": 2005,
+   "edition": "UK",
+   "term": "sudoku",
+   "status": "winner",
+   "verified": true,
+   "source": "https://en.wikipedia.org/w/api.php?action=parse&page=Word_of_the_year&prop=wikitext&format=json&formatversion=2&redirects=1"
+  },
+  {
+   "year": 2006,
+   "edition": "US",
+   "term": "carbon neutral",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+  },
+  {
+   "year": 2006,
+   "edition": "US",
+   "term": "CSA",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+  },
+  {
+   "year": 2006,
+   "edition": "US",
+   "term": "DRM",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+  },
+  {
+   "year": 2006,
+   "edition": "US",
+   "term": "dwarf planet",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+  },
+  {
+   "year": 2006,
+   "edition": "US",
+   "term": "elbow bump",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+  },
+  {
+   "year": 2006,
+   "edition": "US",
+   "term": "fishapod",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+  },
+  {
+   "year": 2006,
+   "edition": "US",
+   "term": "funner",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+  },
+  {
+   "year": 2006,
+   "edition": "US",
+   "term": "ghostriding",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+  },
+  {
+   "year": 2006,
+   "edition": "US",
+   "term": "Islamofascism",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+  },
+  {
+   "year": 2006,
+   "edition": "US",
+   "term": "pregaming",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+  },
+  {
+   "year": 2006,
+   "edition": "UK",
+   "term": "bovvered",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+  },
+  {
+   "year": 2006,
+   "edition": "UK",
+   "term": "blook",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+  },
+  {
+   "year": 2006,
+   "edition": "UK",
+   "term": "He-Tox",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+  },
+  {
+   "year": 2006,
+   "edition": "UK",
+   "term": "Offlish",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+  },
+  {
+   "year": 2006,
+   "edition": "UK",
+   "term": "Wag",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+  },
+  {
+   "year": 2006,
+   "edition": "UK",
+   "term": "Yeppie",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "locavore",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "aging in place",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "bacn",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "cloudware",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "colony collapse disorder",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "cougar",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "MRAP vehicle",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "mumblecore",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "previvor",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "social graph",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "tase",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "term": "upcycling",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "year": 2007,
+   "edition": "UK",
+   "term": "carbon footprint",
+   "status": "winner",
+   "verified": true,
+   "source": "https://corp.oup.com/feature/oxford-word-of-the-year-defining-the-past-20-years/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "hypermiling",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "frugalista",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "moofer",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "topless meeting",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "toxic debt",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "CarrotMob",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "ecohacking",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "hockey mom",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "link bait",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "luchador",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "rewilding",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "staycation",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "tweet",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "term": "wardrobe",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "year": 2008,
+   "edition": "UK",
+   "term": "credit crunch",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2008/10/woty_uk/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "unfriend",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "hashtag",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "intexticated",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "netbook",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "paywall",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "sexting",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "freemium",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "funemployed",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "zombie bank",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "Ardi",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "birther",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "choice mom",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "death panel",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "teabagger",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "brown state",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "green state",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "ecotown",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "deleb",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "term": "tramp stamp",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2009/11/unfriend/"
+  },
+  {
+   "year": 2009,
+   "edition": "UK",
+   "term": "simples",
+   "status": "winner",
+   "verified": true,
+   "source": "https://en.wikipedia.org/w/api.php?action=parse&page=Word_of_the_year&prop=wikitext&format=json&formatversion=2&redirects=1"
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "term": "refudiate",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "term": "bankster",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "term": "crowdsourcing",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "term": "double-dip",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "term": "gleek",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "term": "nom nom",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "term": "retweet",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "term": "Tea Party",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "term": "top kill",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "term": "vuvuzela",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "term": "webisode",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "big society",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "double-dip",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "vuvuzela",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "Tea Party",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "preloading",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "upcycling",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "top kill",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "woot",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "Los 33",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "showmance",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "clickjacking",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "tweeps",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "term": "Boris bike",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2010/11/big-society/"
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "term": "squeezed middle",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "term": "Arab Spring",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "term": "bunga bunga",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "term": "clicktivism",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "term": "crowdfunding",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "term": "fracking",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "term": "gamification",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "term": "Occupy",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "term": "the 99 percent",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "term": "tiger mother",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "term": "sifi",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+  },
+  {
+   "year": 2011,
+   "edition": "UK",
+   "term": "squeezed middle",
+   "status": "winner",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+  },
+  {
+   "year": 2011,
+   "edition": "UK",
+   "term": "Arab Spring",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+  },
+  {
+   "year": 2011,
+   "edition": "UK",
+   "term": "bunga bunga",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+  },
+  {
+   "year": 2011,
+   "edition": "UK",
+   "term": "Occupy",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+  },
+  {
+   "year": 2011,
+   "edition": "UK",
+   "term": "phone hacking",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+  },
+  {
+   "year": 2011,
+   "edition": "UK",
+   "term": "sodcasting",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+  },
+  {
+   "year": 2012,
+   "edition": "US",
+   "term": "GIF",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+  },
+  {
+   "year": 2012,
+   "edition": "US",
+   "term": "Eurogeddon",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+  },
+  {
+   "year": 2012,
+   "edition": "US",
+   "term": "Higgs boson",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+  },
+  {
+   "year": 2012,
+   "edition": "US",
+   "term": "MOOC",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+  },
+  {
+   "year": 2012,
+   "edition": "US",
+   "term": "nomophobia",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+  },
+  {
+   "year": 2012,
+   "edition": "US",
+   "term": "Super PAC",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+  },
+  {
+   "year": 2012,
+   "edition": "US",
+   "term": "superstorm",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+  },
+  {
+   "year": 2012,
+   "edition": "US",
+   "term": "YOLO",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+  },
+  {
+   "year": 2012,
+   "edition": "UK",
+   "term": "omnishambles",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+  },
+  {
+   "year": 2012,
+   "edition": "UK",
+   "term": "Eurogeddon",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+  },
+  {
+   "year": 2012,
+   "edition": "UK",
+   "term": "green-on-blue",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+  },
+  {
+   "year": 2012,
+   "edition": "UK",
+   "term": "Games Maker",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+  },
+  {
+   "year": 2012,
+   "edition": "UK",
+   "term": "Mobot",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+  },
+  {
+   "year": 2012,
+   "edition": "UK",
+   "term": "medal",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+  },
+  {
+   "year": 2012,
+   "edition": "UK",
+   "term": "pleb",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+  },
+  {
+   "year": 2012,
+   "edition": "UK",
+   "term": "mummy porn",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+  },
+  {
+   "year": 2012,
+   "edition": "UK",
+   "term": "second screening",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+  },
+  {
+   "year": 2012,
+   "edition": "UK",
+   "term": "YOLO",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+  },
+  {
+   "year": 2013,
+   "edition": "Joint",
+   "term": "selfie",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+  },
+  {
+   "year": 2013,
+   "edition": "Joint",
+   "term": "bedroom tax",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+  },
+  {
+   "year": 2013,
+   "edition": "Joint",
+   "term": "binge-watch",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+  },
+  {
+   "year": 2013,
+   "edition": "Joint",
+   "term": "bitcoin",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+  },
+  {
+   "year": 2013,
+   "edition": "Joint",
+   "term": "olinguito",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+  },
+  {
+   "year": 2013,
+   "edition": "Joint",
+   "term": "schmeat",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+  },
+  {
+   "year": 2013,
+   "edition": "Joint",
+   "term": "showrooming",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+  },
+  {
+   "year": 2013,
+   "edition": "Joint",
+   "term": "twerk",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+  },
+  {
+   "year": 2014,
+   "edition": "Joint",
+   "term": "vape",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+  },
+  {
+   "year": 2014,
+   "edition": "Joint",
+   "term": "bae",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+  },
+  {
+   "year": 2014,
+   "edition": "Joint",
+   "term": "budtender",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+  },
+  {
+   "year": 2014,
+   "edition": "Joint",
+   "term": "contactless",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+  },
+  {
+   "year": 2014,
+   "edition": "Joint",
+   "term": "indyref",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+  },
+  {
+   "year": 2014,
+   "edition": "Joint",
+   "term": "normcore",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+  },
+  {
+   "year": 2014,
+   "edition": "Joint",
+   "term": "slacktivism",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+  },
+  {
+   "year": 2015,
+   "edition": "Joint",
+   "term": "😂",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+  },
+  {
+   "year": 2015,
+   "edition": "Joint",
+   "term": "ad blocker",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+  },
+  {
+   "year": 2015,
+   "edition": "Joint",
+   "term": "Brexit",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+  },
+  {
+   "year": 2015,
+   "edition": "Joint",
+   "term": "Dark Web",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+  },
+  {
+   "year": 2015,
+   "edition": "Joint",
+   "term": "on fleek",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+  },
+  {
+   "year": 2015,
+   "edition": "Joint",
+   "term": "lumbersexual",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+  },
+  {
+   "year": 2015,
+   "edition": "Joint",
+   "term": "refugee",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+  },
+  {
+   "year": 2015,
+   "edition": "Joint",
+   "term": "sharing economy",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+  },
+  {
+   "year": 2015,
+   "edition": "Joint",
+   "term": "they",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+  },
+  {
+   "year": 2016,
+   "edition": "Joint",
+   "term": "post-truth",
+   "status": "winner",
+   "verified": true,
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+  },
+  {
+   "year": 2016,
+   "edition": "Joint",
+   "term": "adulting",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+  },
+  {
+   "year": 2016,
+   "edition": "Joint",
+   "term": "alt-right",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+  },
+  {
+   "year": 2016,
+   "edition": "Joint",
+   "term": "Brexiteer",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+  },
+  {
+   "year": 2016,
+   "edition": "Joint",
+   "term": "chatbot",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+  },
+  {
+   "year": 2016,
+   "edition": "Joint",
+   "term": "coulrophobia",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+  },
+  {
+   "year": 2016,
+   "edition": "Joint",
+   "term": "glass cliff",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+  },
+  {
+   "year": 2016,
+   "edition": "Joint",
+   "term": "hygge",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+  },
+  {
+   "year": 2016,
+   "edition": "Joint",
+   "term": "Latinx",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+  },
+  {
+   "year": 2016,
+   "edition": "Joint",
+   "term": "woke",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+  },
+  {
+   "year": 2017,
+   "edition": "Joint",
+   "term": "youthquake",
+   "status": "winner",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+  },
+  {
+   "year": 2017,
+   "edition": "Joint",
+   "term": "Antifa",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+  },
+  {
+   "year": 2017,
+   "edition": "Joint",
+   "term": "broflake",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+  },
+  {
+   "year": 2017,
+   "edition": "Joint",
+   "term": "gorpcore",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+  },
+  {
+   "year": 2017,
+   "edition": "Joint",
+   "term": "kompromat",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+  },
+  {
+   "year": 2017,
+   "edition": "Joint",
+   "term": "Milkshake Duck",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+  },
+  {
+   "year": 2017,
+   "edition": "Joint",
+   "term": "newsjacking",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+  },
+  {
+   "year": 2017,
+   "edition": "Joint",
+   "term": "unicorn",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+  },
+  {
+   "year": 2017,
+   "edition": "Joint",
+   "term": "white fragility",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+  },
+  {
+   "year": 2018,
+   "edition": "Joint",
+   "term": "toxic",
+   "status": "winner",
+   "verified": true,
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+  },
+  {
+   "year": 2018,
+   "edition": "Joint",
+   "term": "big dick energy",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+  },
+  {
+   "year": 2018,
+   "edition": "Joint",
+   "term": "cakeism",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+  },
+  {
+   "year": 2018,
+   "edition": "Joint",
+   "term": "gammon",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+  },
+  {
+   "year": 2018,
+   "edition": "Joint",
+   "term": "gaslighting",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+  },
+  {
+   "year": 2018,
+   "edition": "Joint",
+   "term": "incel",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+  },
+  {
+   "year": 2018,
+   "edition": "Joint",
+   "term": "orbiting",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+  },
+  {
+   "year": 2018,
+   "edition": "Joint",
+   "term": "overtourism",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+  },
+  {
+   "year": 2018,
+   "edition": "Joint",
+   "term": "techlash",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "term": "climate emergency",
+   "status": "winner",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2019/"
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "term": "climate action",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2019/"
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "term": "climate crisis",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2019/"
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "term": "climate denial",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2019/"
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "term": "eco-anxiety",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2019/"
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "term": "ecocide",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2019/"
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "term": "extinction",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2019/"
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "term": "flight shame",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2019/"
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "term": "global heating",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2019/"
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "term": "net zero",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2019/"
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "term": "plant-based",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2019/"
+  },
+  {
+   "year": 2021,
+   "edition": "Joint",
+   "term": "vax",
+   "status": "winner",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2021/"
+  },
+  {
+   "year": 2022,
+   "edition": "Joint",
+   "term": "goblin mode",
+   "status": "winner",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2022/"
+  },
+  {
+   "year": 2022,
+   "edition": "Joint",
+   "term": "metaverse",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2022/"
+  },
+  {
+   "year": 2022,
+   "edition": "Joint",
+   "term": "#IStandWith",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2022/"
+  },
+  {
+   "year": 2023,
+   "edition": "Joint",
+   "term": "rizz",
+   "status": "winner",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2023/"
+  },
+  {
+   "year": 2023,
+   "edition": "Joint",
+   "term": "beige flag",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2023/"
+  },
+  {
+   "year": 2023,
+   "edition": "Joint",
+   "term": "de-influencing",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2023/"
+  },
+  {
+   "year": 2023,
+   "edition": "Joint",
+   "term": "heat dome",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2023/"
+  },
+  {
+   "year": 2023,
+   "edition": "Joint",
+   "term": "parasocial",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2023/"
+  },
+  {
+   "year": 2023,
+   "edition": "Joint",
+   "term": "prompt",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2023/"
+  },
+  {
+   "year": 2023,
+   "edition": "Joint",
+   "term": "situationship",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2023/"
+  },
+  {
+   "year": 2023,
+   "edition": "Joint",
+   "term": "Swiftie",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://languages.oup.com/word-of-the-year/2023/"
+  },
+  {
+   "year": 2024,
+   "edition": "Joint",
+   "term": "brain rot",
+   "status": "winner",
+   "verified": true,
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2024,
+   "edition": "Joint",
+   "term": "demure",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2024,
+   "edition": "Joint",
+   "term": "dynamic pricing",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2024,
+   "edition": "Joint",
+   "term": "lore",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2024,
+   "edition": "Joint",
+   "term": "romantasy",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2024,
+   "edition": "Joint",
+   "term": "slop",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2025,
+   "edition": "Joint",
+   "term": "rage bait",
+   "status": "winner",
+   "verified": true,
+   "source": "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2025,
+   "edition": "Joint",
+   "term": "aura farming",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2025,
+   "edition": "Joint",
+   "term": "biohack",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2026,
+   "edition": "Joint",
+   "term": "slopaganda",
+   "status": "winner",
+   "verified": true,
+   "source": "https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2026,
+   "edition": "Joint",
+   "term": "doomerism",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2026,
+   "edition": "Joint",
+   "term": "microdrama",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "year": 2026,
+   "edition": "Joint",
+   "term": "post-literate",
+   "status": "shortlist",
+   "verified": true,
+   "source": "https://corp.oup.com/word-of-the-year/"
+  }
+ ],
+ "coverage": [
+  {
+   "year": 2004,
+   "edition": "UK",
+   "coverage": "missing",
+   "size": 1,
+   "sources": [
+    "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+   ]
+  },
+  {
+   "year": 2005,
+   "edition": "US",
+   "coverage": "complete",
+   "size": 12,
+   "sources": [
+    "https://blog.oup.com/2005/12/all_hail_podcas/"
+   ]
+  },
+  {
+   "year": 2005,
+   "edition": "UK",
+   "coverage": "missing",
+   "size": 1,
+   "sources": [
+    "https://en.wikipedia.org/w/api.php?action=parse&page=Word_of_the_year&prop=wikitext&format=json&formatversion=2&redirects=1"
+   ]
+  },
+  {
+   "year": 2006,
+   "edition": "US",
+   "coverage": "complete",
+   "size": 10,
+   "sources": [
+    "https://blog.oup.com/2006/11/carbon_neutral_/"
+   ]
+  },
+  {
+   "year": 2006,
+   "edition": "UK",
+   "coverage": "partial",
+   "size": 6,
+   "sources": [
+    "https://blog.oup.com/2006/10/bovvered_word_o/",
+    "https://blog.oup.com/2006/10/the_runners_up_/"
+   ]
+  },
+  {
+   "year": 2007,
+   "edition": "US",
+   "coverage": "complete",
+   "size": 12,
+   "sources": [
+    "https://blog.oup.com/2007/11/locavore/"
+   ]
+  },
+  {
+   "year": 2007,
+   "edition": "UK",
+   "coverage": "missing",
+   "size": 1,
+   "sources": [
+    "https://corp.oup.com/feature/oxford-word-of-the-year-defining-the-past-20-years/"
+   ]
+  },
+  {
+   "year": 2008,
+   "edition": "US",
+   "coverage": "complete",
+   "size": 14,
+   "sources": [
+    "https://blog.oup.com/2008/11/hypermiling/"
+   ]
+  },
+  {
+   "year": 2008,
+   "edition": "UK",
+   "coverage": "missing",
+   "size": 1,
+   "sources": [
+    "https://blog.oup.com/2008/10/woty_uk/"
+   ]
+  },
+  {
+   "year": 2009,
+   "edition": "US",
+   "coverage": "complete",
+   "size": 19,
+   "sources": [
+    "https://blog.oup.com/2009/11/unfriend/"
+   ]
+  },
+  {
+   "year": 2009,
+   "edition": "UK",
+   "coverage": "missing",
+   "size": 1,
+   "sources": [
+    "https://en.wikipedia.org/w/api.php?action=parse&page=Word_of_the_year&prop=wikitext&format=json&formatversion=2&redirects=1"
+   ]
+  },
+  {
+   "year": 2010,
+   "edition": "US",
+   "coverage": "complete",
+   "size": 11,
+   "sources": [
+    "https://blog.oup.com/2010/11/refudiate-2/"
+   ]
+  },
+  {
+   "year": 2010,
+   "edition": "UK",
+   "coverage": "complete",
+   "size": 13,
+   "sources": [
+    "https://blog.oup.com/2010/11/big-society/"
+   ]
+  },
+  {
+   "year": 2011,
+   "edition": "US",
+   "coverage": "complete",
+   "size": 11,
+   "sources": [
+    "https://blog.oup.com/2011/11/squeezed-middle/"
+   ]
+  },
+  {
+   "year": 2011,
+   "edition": "UK",
+   "coverage": "partial",
+   "size": 6,
+   "sources": [
+    "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+   ]
+  },
+  {
+   "year": 2012,
+   "edition": "US",
+   "coverage": "complete",
+   "size": 8,
+   "sources": [
+    "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+   ]
+  },
+  {
+   "year": 2012,
+   "edition": "UK",
+   "coverage": "partial",
+   "size": 10,
+   "sources": [
+    "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+    "https://web.archive.org/web/20121116002324id_/http://blog.oxforddictionaries.com:80/2012/11/word-of-the-year-2012-runners-up/"
+   ]
+  },
+  {
+   "year": 2013,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 8,
+   "sources": [
+    "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/",
+    "https://web.archive.org/web/20131122190008id_/http://blog.oxforddictionaries.com:80/2013/11/word-of-the-year-runners-up"
+   ]
+  },
+  {
+   "year": 2014,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 7,
+   "sources": [
+    "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+   ]
+  },
+  {
+   "year": 2015,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 9,
+   "sources": [
+    "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+   ]
+  },
+  {
+   "year": 2016,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 10,
+   "sources": [
+    "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+   ]
+  },
+  {
+   "year": 2017,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 9,
+   "sources": [
+    "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017",
+    "https://web.archive.org/web/20171215062054id_/https://en.oxforddictionaries.com/word-of-the-year/shortlist-2017"
+   ]
+  },
+  {
+   "year": 2018,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 9,
+   "sources": [
+    "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+    "https://web.archive.org/web/20181118014105id_/https://en.oxforddictionaries.com/word-of-the-year/shortlist-2018"
+   ]
+  },
+  {
+   "year": 2019,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 11,
+   "sources": [
+    "https://languages.oup.com/word-of-the-year/2019/",
+    "https://corp.oup.com/feature/oxford-word-of-the-year-defining-the-past-20-years/"
+   ]
+  },
+  {
+   "year": 2020,
+   "edition": "Joint",
+   "coverage": "none",
+   "size": 0,
+   "sources": [
+    "https://corp.oup.com/word-of-the-year/"
+   ]
+  },
+  {
+   "year": 2021,
+   "edition": "Joint",
+   "coverage": "none",
+   "size": 1,
+   "sources": [
+    "https://languages.oup.com/word-of-the-year/2021/",
+    "https://corp.oup.com/word-of-the-year/"
+   ]
+  },
+  {
+   "year": 2022,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 3,
+   "sources": [
+    "https://languages.oup.com/word-of-the-year/2022/",
+    "https://corp.oup.com/word-of-the-year/"
+   ]
+  },
+  {
+   "year": 2023,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 8,
+   "sources": [
+    "https://languages.oup.com/word-of-the-year/2023/",
+    "https://corp.oup.com/word-of-the-year/",
+    "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+   ]
+  },
+  {
+   "year": 2024,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 6,
+   "sources": [
+    "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+   ]
+  },
+  {
+   "year": 2025,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 3,
+   "sources": [
+    "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/"
+   ]
+  },
+  {
+   "year": 2026,
+   "edition": "Joint",
+   "coverage": "complete",
+   "size": 4,
+   "sources": [
+    "https://corp.oup.com/word-of-the-year/"
+   ]
+  }
+ ]
+}

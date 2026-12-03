@@ -65,3 +65,4 @@ button.picked:not(.win) { border: 2px dashed var(--ink); }
 h3.facet { font-size: 14px; margin: 12px 0 2px; }
 .split th:first-child, .split td:first-child { width: 3.6em; white-space: nowrap; overflow-wrap: normal; }
 @media (max-width: 520px) { .split .word { font-size: 15px; } }
+footer a { color: inherit; }

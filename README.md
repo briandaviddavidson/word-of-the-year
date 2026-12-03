@@ -1,6 +1,6 @@
 # Defining the Year
 
-A data story about the Oxford Word of the Year, from 2004 to the latest winner, and the words each one beat. Static site built with Vite and Observable Plot. Live at **[briandaviddavidson.com/word-of-the-year/](https://briandaviddavidson.com/word-of-the-year/)**.
+A data story about the Oxford Word of the Year, from 2004 to the latest winner, and the words each one beat. Static site built with Vite and Observable Plot. Live at **[briandaviddavidson.com/word/](https://briandaviddavidson.com/word/)**.
 
 1. How long each year's list was
 2. Which themes gained and lost ground
@@ -17,7 +17,7 @@ npm install
 npm run dev      # local preview, uses the committed data
 npm run build    # static site in dist/ (relative paths, deploy anywhere)
 ```
-For briandaviddavidson.com, build with `vite build --base /word-of-the-year/`.
+For briandaviddavidson.com, build with `vite build --base /word/`.
 
 ## Refresh the data
 ```sh

@@ -6,7 +6,8 @@
    "term": "chav",
    "status": "winner",
    "verified": true,
-   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011",
+   "theme": "culture"
   },
   {
    "year": 2005,
@@ -14,7 +15,8 @@
    "term": "podcast",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "tech"
   },
   {
    "year": 2005,
@@ -22,7 +24,8 @@
    "term": "bird flu",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "health"
   },
   {
    "year": 2005,
@@ -30,7 +33,8 @@
    "term": "ICE",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "tech"
   },
   {
    "year": 2005,
@@ -38,7 +42,8 @@
    "term": "IDP",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "politics"
   },
   {
    "year": 2005,
@@ -46,7 +51,8 @@
    "term": "IED",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "politics"
   },
   {
    "year": 2005,
@@ -54,7 +60,8 @@
    "term": "lifehack",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "tech"
   },
   {
    "year": 2005,
@@ -62,7 +69,8 @@
    "term": "persistent vegetative state",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "health"
   },
   {
    "year": 2005,
@@ -70,7 +78,8 @@
    "term": "reggaeton",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "culture"
   },
   {
    "year": 2005,
@@ -78,7 +87,8 @@
    "term": "rootkit",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "tech"
   },
   {
    "year": 2005,
@@ -86,7 +96,8 @@
    "term": "squick",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "culture"
   },
   {
    "year": 2005,
@@ -94,7 +105,8 @@
    "term": "sudoku",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "culture"
   },
   {
    "year": 2005,
@@ -102,7 +114,8 @@
    "term": "trans fat",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2005/12/all_hail_podcas/"
+   "source": "https://blog.oup.com/2005/12/all_hail_podcas/",
+   "theme": "health"
   },
   {
    "year": 2005,
@@ -110,7 +123,8 @@
    "term": "sudoku",
    "status": "winner",
    "verified": true,
-   "source": "https://en.wikipedia.org/w/api.php?action=parse&page=Word_of_the_year&prop=wikitext&format=json&formatversion=2&redirects=1"
+   "source": "https://en.wikipedia.org/w/api.php?action=parse&page=Word_of_the_year&prop=wikitext&format=json&formatversion=2&redirects=1",
+   "theme": "culture"
   },
   {
    "year": 2006,
@@ -118,7 +132,8 @@
    "term": "carbon neutral",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/",
+   "theme": "environment"
   },
   {
    "year": 2006,
@@ -126,7 +141,8 @@
    "term": "CSA",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/",
+   "theme": "environment"
   },
   {
    "year": 2006,
@@ -134,7 +150,8 @@
    "term": "DRM",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/",
+   "theme": "tech"
   },
   {
    "year": 2006,
@@ -142,7 +159,8 @@
    "term": "dwarf planet",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/",
+   "theme": "health"
   },
   {
    "year": 2006,
@@ -150,7 +168,8 @@
    "term": "elbow bump",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/",
+   "theme": "health"
   },
   {
    "year": 2006,
@@ -158,7 +177,8 @@
    "term": "fishapod",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/",
+   "theme": "health"
   },
   {
    "year": 2006,
@@ -166,7 +186,8 @@
    "term": "funner",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/",
+   "theme": "culture"
   },
   {
    "year": 2006,
@@ -174,7 +195,8 @@
    "term": "ghostriding",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/",
+   "theme": "culture"
   },
   {
    "year": 2006,
@@ -182,7 +204,8 @@
    "term": "Islamofascism",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/",
+   "theme": "politics"
   },
   {
    "year": 2006,
@@ -190,7 +213,8 @@
    "term": "pregaming",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/11/carbon_neutral_/"
+   "source": "https://blog.oup.com/2006/11/carbon_neutral_/",
+   "theme": "culture"
   },
   {
    "year": 2006,
@@ -198,7 +222,8 @@
    "term": "bovvered",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/",
+   "theme": "culture"
   },
   {
    "year": 2006,
@@ -206,7 +231,8 @@
    "term": "blook",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/",
+   "theme": "culture"
   },
   {
    "year": 2006,
@@ -214,7 +240,8 @@
    "term": "He-Tox",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/",
+   "theme": "culture"
   },
   {
    "year": 2006,
@@ -222,7 +249,8 @@
    "term": "Offlish",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/",
+   "theme": "economy"
   },
   {
    "year": 2006,
@@ -230,7 +258,8 @@
    "term": "Wag",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/",
+   "theme": "culture"
   },
   {
    "year": 2006,
@@ -238,7 +267,8 @@
    "term": "Yeppie",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2006/10/bovvered_word_o/"
+   "source": "https://blog.oup.com/2006/10/bovvered_word_o/",
+   "theme": "economy"
   },
   {
    "year": 2007,
@@ -246,7 +276,8 @@
    "term": "locavore",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "environment"
   },
   {
    "year": 2007,
@@ -254,7 +285,8 @@
    "term": "aging in place",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "culture"
   },
   {
    "year": 2007,
@@ -262,7 +294,8 @@
    "term": "bacn",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "tech"
   },
   {
    "year": 2007,
@@ -270,7 +303,8 @@
    "term": "cloudware",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "tech"
   },
   {
    "year": 2007,
@@ -278,7 +312,8 @@
    "term": "colony collapse disorder",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "environment"
   },
   {
    "year": 2007,
@@ -286,7 +321,8 @@
    "term": "cougar",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "culture"
   },
   {
    "year": 2007,
@@ -294,7 +330,8 @@
    "term": "MRAP vehicle",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "politics"
   },
   {
    "year": 2007,
@@ -302,7 +339,8 @@
    "term": "mumblecore",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "culture"
   },
   {
    "year": 2007,
@@ -310,7 +348,8 @@
    "term": "previvor",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "health"
   },
   {
    "year": 2007,
@@ -318,7 +357,8 @@
    "term": "social graph",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "tech"
   },
   {
    "year": 2007,
@@ -326,7 +366,8 @@
    "term": "tase",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "culture"
   },
   {
    "year": 2007,
@@ -334,7 +375,8 @@
    "term": "upcycling",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2007/11/locavore/"
+   "source": "https://blog.oup.com/2007/11/locavore/",
+   "theme": "environment"
   },
   {
    "year": 2007,
@@ -342,7 +384,8 @@
    "term": "carbon footprint",
    "status": "winner",
    "verified": true,
-   "source": "https://corp.oup.com/feature/oxford-word-of-the-year-defining-the-past-20-years/"
+   "source": "https://corp.oup.com/feature/oxford-word-of-the-year-defining-the-past-20-years/",
+   "theme": "environment"
   },
   {
    "year": 2008,
@@ -350,7 +393,8 @@
    "term": "hypermiling",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "environment"
   },
   {
    "year": 2008,
@@ -358,7 +402,8 @@
    "term": "frugalista",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "culture"
   },
   {
    "year": 2008,
@@ -366,7 +411,8 @@
    "term": "moofer",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "tech"
   },
   {
    "year": 2008,
@@ -374,7 +420,8 @@
    "term": "topless meeting",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "culture"
   },
   {
    "year": 2008,
@@ -382,7 +429,8 @@
    "term": "toxic debt",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "economy"
   },
   {
    "year": 2008,
@@ -390,7 +438,8 @@
    "term": "CarrotMob",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "environment"
   },
   {
    "year": 2008,
@@ -398,7 +447,8 @@
    "term": "ecohacking",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "environment"
   },
   {
    "year": 2008,
@@ -406,7 +456,8 @@
    "term": "hockey mom",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "culture"
   },
   {
    "year": 2008,
@@ -414,7 +465,8 @@
    "term": "link bait",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "tech"
   },
   {
    "year": 2008,
@@ -422,7 +474,8 @@
    "term": "luchador",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "culture"
   },
   {
    "year": 2008,
@@ -430,7 +483,8 @@
    "term": "rewilding",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "environment"
   },
   {
    "year": 2008,
@@ -438,7 +492,8 @@
    "term": "staycation",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "culture"
   },
   {
    "year": 2008,
@@ -446,7 +501,8 @@
    "term": "tweet",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "tech"
   },
   {
    "year": 2008,
@@ -454,7 +510,8 @@
    "term": "wardrobe",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2008/11/hypermiling/"
+   "source": "https://blog.oup.com/2008/11/hypermiling/",
+   "theme": "culture"
   },
   {
    "year": 2008,
@@ -462,7 +519,8 @@
    "term": "credit crunch",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2008/10/woty_uk/"
+   "source": "https://blog.oup.com/2008/10/woty_uk/",
+   "theme": "economy"
   },
   {
    "year": 2009,
@@ -470,7 +528,8 @@
    "term": "unfriend",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "tech"
   },
   {
    "year": 2009,
@@ -478,7 +537,8 @@
    "term": "hashtag",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "tech"
   },
   {
    "year": 2009,
@@ -486,7 +546,8 @@
    "term": "intexticated",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "tech"
   },
   {
    "year": 2009,
@@ -494,7 +555,8 @@
    "term": "netbook",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "tech"
   },
   {
    "year": 2009,
@@ -502,7 +564,8 @@
    "term": "paywall",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "tech"
   },
   {
    "year": 2009,
@@ -510,7 +573,8 @@
    "term": "sexting",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "tech"
   },
   {
    "year": 2009,
@@ -518,7 +582,8 @@
    "term": "freemium",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "economy"
   },
   {
    "year": 2009,
@@ -526,7 +591,8 @@
    "term": "funemployed",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "economy"
   },
   {
    "year": 2009,
@@ -534,7 +600,8 @@
    "term": "zombie bank",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "economy"
   },
   {
    "year": 2009,
@@ -542,7 +609,8 @@
    "term": "Ardi",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "health"
   },
   {
    "year": 2009,
@@ -550,7 +618,8 @@
    "term": "birther",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "politics"
   },
   {
    "year": 2009,
@@ -558,7 +627,8 @@
    "term": "choice mom",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "culture"
   },
   {
    "year": 2009,
@@ -566,7 +636,8 @@
    "term": "death panel",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "politics"
   },
   {
    "year": 2009,
@@ -574,7 +645,8 @@
    "term": "teabagger",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "politics"
   },
   {
    "year": 2009,
@@ -582,7 +654,8 @@
    "term": "brown state",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "environment"
   },
   {
    "year": 2009,
@@ -590,7 +663,8 @@
    "term": "green state",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "environment"
   },
   {
    "year": 2009,
@@ -598,7 +672,8 @@
    "term": "ecotown",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "environment"
   },
   {
    "year": 2009,
@@ -606,7 +681,8 @@
    "term": "deleb",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "culture"
   },
   {
    "year": 2009,
@@ -614,7 +690,8 @@
    "term": "tramp stamp",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2009/11/unfriend/"
+   "source": "https://blog.oup.com/2009/11/unfriend/",
+   "theme": "culture"
   },
   {
    "year": 2009,
@@ -622,7 +699,8 @@
    "term": "simples",
    "status": "winner",
    "verified": true,
-   "source": "https://en.wikipedia.org/w/api.php?action=parse&page=Word_of_the_year&prop=wikitext&format=json&formatversion=2&redirects=1"
+   "source": "https://en.wikipedia.org/w/api.php?action=parse&page=Word_of_the_year&prop=wikitext&format=json&formatversion=2&redirects=1",
+   "theme": "culture"
   },
   {
    "year": 2010,
@@ -630,7 +708,8 @@
    "term": "refudiate",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+   "source": "https://blog.oup.com/2010/11/refudiate-2/",
+   "theme": "politics"
   },
   {
    "year": 2010,
@@ -638,7 +717,8 @@
    "term": "bankster",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+   "source": "https://blog.oup.com/2010/11/refudiate-2/",
+   "theme": "economy"
   },
   {
    "year": 2010,
@@ -646,7 +726,8 @@
    "term": "crowdsourcing",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+   "source": "https://blog.oup.com/2010/11/refudiate-2/",
+   "theme": "tech"
   },
   {
    "year": 2010,
@@ -654,7 +735,8 @@
    "term": "double-dip",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+   "source": "https://blog.oup.com/2010/11/refudiate-2/",
+   "theme": "economy"
   },
   {
    "year": 2010,
@@ -662,7 +744,8 @@
    "term": "gleek",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+   "source": "https://blog.oup.com/2010/11/refudiate-2/",
+   "theme": "culture"
   },
   {
    "year": 2010,
@@ -670,7 +753,8 @@
    "term": "nom nom",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+   "source": "https://blog.oup.com/2010/11/refudiate-2/",
+   "theme": "culture"
   },
   {
    "year": 2010,
@@ -678,7 +762,8 @@
    "term": "retweet",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+   "source": "https://blog.oup.com/2010/11/refudiate-2/",
+   "theme": "tech"
   },
   {
    "year": 2010,
@@ -686,7 +771,8 @@
    "term": "Tea Party",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+   "source": "https://blog.oup.com/2010/11/refudiate-2/",
+   "theme": "politics"
   },
   {
    "year": 2010,
@@ -694,7 +780,8 @@
    "term": "top kill",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+   "source": "https://blog.oup.com/2010/11/refudiate-2/",
+   "theme": "environment"
   },
   {
    "year": 2010,
@@ -702,7 +789,8 @@
    "term": "vuvuzela",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+   "source": "https://blog.oup.com/2010/11/refudiate-2/",
+   "theme": "culture"
   },
   {
    "year": 2010,
@@ -710,7 +798,8 @@
    "term": "webisode",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+   "source": "https://blog.oup.com/2010/11/refudiate-2/",
+   "theme": "tech"
   },
   {
    "year": 2010,
@@ -718,7 +807,8 @@
    "term": "big society",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "politics"
   },
   {
    "year": 2010,
@@ -726,7 +816,8 @@
    "term": "double-dip",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "economy"
   },
   {
    "year": 2010,
@@ -734,7 +825,8 @@
    "term": "vuvuzela",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "culture"
   },
   {
    "year": 2010,
@@ -742,7 +834,8 @@
    "term": "Tea Party",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "politics"
   },
   {
    "year": 2010,
@@ -750,7 +843,8 @@
    "term": "preloading",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "culture"
   },
   {
    "year": 2010,
@@ -758,7 +852,8 @@
    "term": "upcycling",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "environment"
   },
   {
    "year": 2010,
@@ -766,7 +861,8 @@
    "term": "top kill",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "environment"
   },
   {
    "year": 2010,
@@ -774,7 +870,8 @@
    "term": "woot",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "culture"
   },
   {
    "year": 2010,
@@ -782,7 +879,8 @@
    "term": "Los 33",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "culture"
   },
   {
    "year": 2010,
@@ -790,7 +888,8 @@
    "term": "showmance",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "culture"
   },
   {
    "year": 2010,
@@ -798,7 +897,8 @@
    "term": "clickjacking",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "tech"
   },
   {
    "year": 2010,
@@ -806,7 +906,8 @@
    "term": "tweeps",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "tech"
   },
   {
    "year": 2010,
@@ -814,7 +915,8 @@
    "term": "Boris bike",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2010/11/big-society/"
+   "source": "https://blog.oup.com/2010/11/big-society/",
+   "theme": "politics"
   },
   {
    "year": 2011,
@@ -822,7 +924,8 @@
    "term": "squeezed middle",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/",
+   "theme": "economy"
   },
   {
    "year": 2011,
@@ -830,7 +933,8 @@
    "term": "Arab Spring",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/",
+   "theme": "politics"
   },
   {
    "year": 2011,
@@ -838,7 +942,8 @@
    "term": "bunga bunga",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/",
+   "theme": "culture"
   },
   {
    "year": 2011,
@@ -846,7 +951,8 @@
    "term": "clicktivism",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/",
+   "theme": "tech"
   },
   {
    "year": 2011,
@@ -854,7 +960,8 @@
    "term": "crowdfunding",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/",
+   "theme": "tech"
   },
   {
    "year": 2011,
@@ -862,7 +969,8 @@
    "term": "fracking",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/",
+   "theme": "environment"
   },
   {
    "year": 2011,
@@ -870,7 +978,8 @@
    "term": "gamification",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/",
+   "theme": "tech"
   },
   {
    "year": 2011,
@@ -878,7 +987,8 @@
    "term": "Occupy",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/",
+   "theme": "politics"
   },
   {
    "year": 2011,
@@ -886,7 +996,8 @@
    "term": "the 99 percent",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/",
+   "theme": "economy"
   },
   {
    "year": 2011,
@@ -894,7 +1005,8 @@
    "term": "tiger mother",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/",
+   "theme": "culture"
   },
   {
    "year": 2011,
@@ -902,7 +1014,8 @@
    "term": "sifi",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2011/11/squeezed-middle/"
+   "source": "https://blog.oup.com/2011/11/squeezed-middle/",
+   "theme": "economy"
   },
   {
    "year": 2011,
@@ -910,7 +1023,8 @@
    "term": "squeezed middle",
    "status": "winner",
    "verified": true,
-   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011",
+   "theme": "economy"
   },
   {
    "year": 2011,
@@ -918,7 +1032,8 @@
    "term": "Arab Spring",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011",
+   "theme": "politics"
   },
   {
    "year": 2011,
@@ -926,7 +1041,8 @@
    "term": "bunga bunga",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011",
+   "theme": "culture"
   },
   {
    "year": 2011,
@@ -934,7 +1050,8 @@
    "term": "Occupy",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011",
+   "theme": "politics"
   },
   {
    "year": 2011,
@@ -942,7 +1059,8 @@
    "term": "phone hacking",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011",
+   "theme": "politics"
   },
   {
    "year": 2011,
@@ -950,7 +1068,8 @@
    "term": "sodcasting",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011"
+   "source": "https://web.archive.org/web/20181207213010id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2011",
+   "theme": "culture"
   },
   {
    "year": 2012,
@@ -958,7 +1077,8 @@
    "term": "GIF",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/",
+   "theme": "tech"
   },
   {
    "year": 2012,
@@ -966,7 +1086,8 @@
    "term": "Eurogeddon",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/",
+   "theme": "economy"
   },
   {
    "year": 2012,
@@ -974,7 +1095,8 @@
    "term": "Higgs boson",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/",
+   "theme": "health"
   },
   {
    "year": 2012,
@@ -982,7 +1104,8 @@
    "term": "MOOC",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/",
+   "theme": "tech"
   },
   {
    "year": 2012,
@@ -990,7 +1113,8 @@
    "term": "nomophobia",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/",
+   "theme": "tech"
   },
   {
    "year": 2012,
@@ -998,7 +1122,8 @@
    "term": "Super PAC",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/",
+   "theme": "politics"
   },
   {
    "year": 2012,
@@ -1006,7 +1131,8 @@
    "term": "superstorm",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/",
+   "theme": "environment"
   },
   {
    "year": 2012,
@@ -1014,7 +1140,8 @@
    "term": "YOLO",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/",
+   "theme": "culture"
   },
   {
    "year": 2012,
@@ -1022,7 +1149,8 @@
    "term": "omnishambles",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+   "theme": "politics"
   },
   {
    "year": 2012,
@@ -1030,7 +1158,8 @@
    "term": "Eurogeddon",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+   "theme": "economy"
   },
   {
    "year": 2012,
@@ -1038,7 +1167,8 @@
    "term": "green-on-blue",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+   "theme": "politics"
   },
   {
    "year": 2012,
@@ -1046,7 +1176,8 @@
    "term": "Games Maker",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+   "theme": "culture"
   },
   {
    "year": 2012,
@@ -1054,7 +1185,8 @@
    "term": "Mobot",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+   "theme": "culture"
   },
   {
    "year": 2012,
@@ -1062,7 +1194,8 @@
    "term": "medal",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+   "theme": "culture"
   },
   {
    "year": 2012,
@@ -1070,7 +1203,8 @@
    "term": "pleb",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+   "theme": "politics"
   },
   {
    "year": 2012,
@@ -1078,7 +1212,8 @@
    "term": "mummy porn",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+   "theme": "culture"
   },
   {
    "year": 2012,
@@ -1086,7 +1221,8 @@
    "term": "second screening",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+   "theme": "tech"
   },
   {
    "year": 2012,
@@ -1094,7 +1230,8 @@
    "term": "YOLO",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+   "theme": "culture"
   },
   {
    "year": 2013,
@@ -1102,7 +1239,8 @@
    "term": "selfie",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/",
+   "theme": "tech"
   },
   {
    "year": 2013,
@@ -1110,7 +1248,8 @@
    "term": "bedroom tax",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/",
+   "theme": "economy"
   },
   {
    "year": 2013,
@@ -1118,7 +1257,8 @@
    "term": "binge-watch",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/",
+   "theme": "tech"
   },
   {
    "year": 2013,
@@ -1126,7 +1266,8 @@
    "term": "bitcoin",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/",
+   "theme": "tech"
   },
   {
    "year": 2013,
@@ -1134,7 +1275,8 @@
    "term": "olinguito",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/",
+   "theme": "environment"
   },
   {
    "year": 2013,
@@ -1142,7 +1284,8 @@
    "term": "schmeat",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/",
+   "theme": "environment"
   },
   {
    "year": 2013,
@@ -1150,7 +1293,8 @@
    "term": "showrooming",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/",
+   "theme": "tech"
   },
   {
    "year": 2013,
@@ -1158,7 +1302,8 @@
    "term": "twerk",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/",
+   "theme": "culture"
   },
   {
    "year": 2014,
@@ -1166,7 +1311,8 @@
    "term": "vape",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/",
+   "theme": "culture"
   },
   {
    "year": 2014,
@@ -1174,7 +1320,8 @@
    "term": "bae",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/",
+   "theme": "culture"
   },
   {
    "year": 2014,
@@ -1182,7 +1329,8 @@
    "term": "budtender",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/",
+   "theme": "economy"
   },
   {
    "year": 2014,
@@ -1190,7 +1338,8 @@
    "term": "contactless",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/",
+   "theme": "tech"
   },
   {
    "year": 2014,
@@ -1198,7 +1347,8 @@
    "term": "indyref",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/",
+   "theme": "politics"
   },
   {
    "year": 2014,
@@ -1206,7 +1356,8 @@
    "term": "normcore",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/",
+   "theme": "culture"
   },
   {
    "year": 2014,
@@ -1214,7 +1365,8 @@
    "term": "slacktivism",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/",
+   "theme": "tech"
   },
   {
    "year": 2015,
@@ -1222,7 +1374,8 @@
    "term": "😂",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/",
+   "theme": "tech"
   },
   {
    "year": 2015,
@@ -1230,7 +1383,8 @@
    "term": "ad blocker",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/",
+   "theme": "tech"
   },
   {
    "year": 2015,
@@ -1238,7 +1392,8 @@
    "term": "Brexit",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/",
+   "theme": "politics"
   },
   {
    "year": 2015,
@@ -1246,7 +1401,8 @@
    "term": "Dark Web",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/",
+   "theme": "tech"
   },
   {
    "year": 2015,
@@ -1254,7 +1410,8 @@
    "term": "on fleek",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/",
+   "theme": "culture"
   },
   {
    "year": 2015,
@@ -1262,7 +1419,8 @@
    "term": "lumbersexual",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/",
+   "theme": "culture"
   },
   {
    "year": 2015,
@@ -1270,7 +1428,8 @@
    "term": "refugee",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/",
+   "theme": "politics"
   },
   {
    "year": 2015,
@@ -1278,7 +1437,8 @@
    "term": "sharing economy",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/",
+   "theme": "economy"
   },
   {
    "year": 2015,
@@ -1286,7 +1446,8 @@
    "term": "they",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/"
+   "source": "https://blog.oup.com/2015/11/oxford-dictionaries-word-of-the-year-2015-emoji-face-tears-joy/",
+   "theme": "politics"
   },
   {
    "year": 2016,
@@ -1294,7 +1455,8 @@
    "term": "post-truth",
    "status": "winner",
    "verified": true,
-   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/",
+   "theme": "politics"
   },
   {
    "year": 2016,
@@ -1302,7 +1464,8 @@
    "term": "adulting",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/",
+   "theme": "culture"
   },
   {
    "year": 2016,
@@ -1310,7 +1473,8 @@
    "term": "alt-right",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/",
+   "theme": "politics"
   },
   {
    "year": 2016,
@@ -1318,7 +1482,8 @@
    "term": "Brexiteer",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/",
+   "theme": "politics"
   },
   {
    "year": 2016,
@@ -1326,7 +1491,8 @@
    "term": "chatbot",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/",
+   "theme": "tech"
   },
   {
    "year": 2016,
@@ -1334,7 +1500,8 @@
    "term": "coulrophobia",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/",
+   "theme": "culture"
   },
   {
    "year": 2016,
@@ -1342,7 +1509,8 @@
    "term": "glass cliff",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/",
+   "theme": "politics"
   },
   {
    "year": 2016,
@@ -1350,7 +1518,8 @@
    "term": "hygge",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/",
+   "theme": "culture"
   },
   {
    "year": 2016,
@@ -1358,7 +1527,8 @@
    "term": "Latinx",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/",
+   "theme": "politics"
   },
   {
    "year": 2016,
@@ -1366,7 +1536,8 @@
    "term": "woke",
    "status": "shortlist",
    "verified": true,
-   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/",
+   "theme": "politics"
   },
   {
    "year": 2017,
@@ -1374,7 +1545,8 @@
    "term": "youthquake",
    "status": "winner",
    "verified": true,
-   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017",
+   "theme": "politics"
   },
   {
    "year": 2017,
@@ -1382,7 +1554,8 @@
    "term": "Antifa",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017",
+   "theme": "politics"
   },
   {
    "year": 2017,
@@ -1390,7 +1563,8 @@
    "term": "broflake",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017",
+   "theme": "politics"
   },
   {
    "year": 2017,
@@ -1398,7 +1572,8 @@
    "term": "gorpcore",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017",
+   "theme": "culture"
   },
   {
    "year": 2017,
@@ -1406,7 +1581,8 @@
    "term": "kompromat",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017",
+   "theme": "politics"
   },
   {
    "year": 2017,
@@ -1414,7 +1590,8 @@
    "term": "Milkshake Duck",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017",
+   "theme": "tech"
   },
   {
    "year": 2017,
@@ -1422,7 +1599,8 @@
    "term": "newsjacking",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017",
+   "theme": "tech"
   },
   {
    "year": 2017,
@@ -1430,7 +1608,8 @@
    "term": "unicorn",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017",
+   "theme": "culture"
   },
   {
    "year": 2017,
@@ -1438,7 +1617,8 @@
    "term": "white fragility",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017",
+   "theme": "politics"
   },
   {
    "year": 2018,
@@ -1446,7 +1626,8 @@
    "term": "toxic",
    "status": "winner",
    "verified": true,
-   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+   "theme": "culture"
   },
   {
    "year": 2018,
@@ -1454,7 +1635,8 @@
    "term": "big dick energy",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+   "theme": "culture"
   },
   {
    "year": 2018,
@@ -1462,7 +1644,8 @@
    "term": "cakeism",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+   "theme": "politics"
   },
   {
    "year": 2018,
@@ -1470,7 +1653,8 @@
    "term": "gammon",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+   "theme": "politics"
   },
   {
    "year": 2018,
@@ -1478,7 +1662,8 @@
    "term": "gaslighting",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+   "theme": "health"
   },
   {
    "year": 2018,
@@ -1486,7 +1671,8 @@
    "term": "incel",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+   "theme": "politics"
   },
   {
    "year": 2018,
@@ -1494,7 +1680,8 @@
    "term": "orbiting",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+   "theme": "tech"
   },
   {
    "year": 2018,
@@ -1502,7 +1689,8 @@
    "term": "overtourism",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+   "theme": "environment"
   },
   {
    "year": 2018,
@@ -1510,7 +1698,8 @@
    "term": "techlash",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+   "theme": "tech"
   },
   {
    "year": 2019,
@@ -1518,7 +1707,8 @@
    "term": "climate emergency",
    "status": "winner",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2019/"
+   "source": "https://languages.oup.com/word-of-the-year/2019/",
+   "theme": "environment"
   },
   {
    "year": 2019,
@@ -1526,7 +1716,8 @@
    "term": "climate action",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2019/"
+   "source": "https://languages.oup.com/word-of-the-year/2019/",
+   "theme": "environment"
   },
   {
    "year": 2019,
@@ -1534,7 +1725,8 @@
    "term": "climate crisis",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2019/"
+   "source": "https://languages.oup.com/word-of-the-year/2019/",
+   "theme": "environment"
   },
   {
    "year": 2019,
@@ -1542,7 +1734,8 @@
    "term": "climate denial",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2019/"
+   "source": "https://languages.oup.com/word-of-the-year/2019/",
+   "theme": "environment"
   },
   {
    "year": 2019,
@@ -1550,7 +1743,8 @@
    "term": "eco-anxiety",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2019/"
+   "source": "https://languages.oup.com/word-of-the-year/2019/",
+   "theme": "environment"
   },
   {
    "year": 2019,
@@ -1558,7 +1752,8 @@
    "term": "ecocide",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2019/"
+   "source": "https://languages.oup.com/word-of-the-year/2019/",
+   "theme": "environment"
   },
   {
    "year": 2019,
@@ -1566,7 +1761,8 @@
    "term": "extinction",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2019/"
+   "source": "https://languages.oup.com/word-of-the-year/2019/",
+   "theme": "environment"
   },
   {
    "year": 2019,
@@ -1574,7 +1770,8 @@
    "term": "flight shame",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2019/"
+   "source": "https://languages.oup.com/word-of-the-year/2019/",
+   "theme": "environment"
   },
   {
    "year": 2019,
@@ -1582,7 +1779,8 @@
    "term": "global heating",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2019/"
+   "source": "https://languages.oup.com/word-of-the-year/2019/",
+   "theme": "environment"
   },
   {
    "year": 2019,
@@ -1590,7 +1788,8 @@
    "term": "net zero",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2019/"
+   "source": "https://languages.oup.com/word-of-the-year/2019/",
+   "theme": "environment"
   },
   {
    "year": 2019,
@@ -1598,7 +1797,8 @@
    "term": "plant-based",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2019/"
+   "source": "https://languages.oup.com/word-of-the-year/2019/",
+   "theme": "environment"
   },
   {
    "year": 2021,
@@ -1606,7 +1806,8 @@
    "term": "vax",
    "status": "winner",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2021/"
+   "source": "https://languages.oup.com/word-of-the-year/2021/",
+   "theme": "health"
   },
   {
    "year": 2022,
@@ -1614,7 +1815,8 @@
    "term": "goblin mode",
    "status": "winner",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2022/"
+   "source": "https://languages.oup.com/word-of-the-year/2022/",
+   "theme": "culture"
   },
   {
    "year": 2022,
@@ -1622,7 +1824,8 @@
    "term": "metaverse",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2022/"
+   "source": "https://languages.oup.com/word-of-the-year/2022/",
+   "theme": "tech"
   },
   {
    "year": 2022,
@@ -1630,7 +1833,8 @@
    "term": "#IStandWith",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2022/"
+   "source": "https://languages.oup.com/word-of-the-year/2022/",
+   "theme": "tech"
   },
   {
    "year": 2023,
@@ -1638,7 +1842,8 @@
    "term": "rizz",
    "status": "winner",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2023/"
+   "source": "https://languages.oup.com/word-of-the-year/2023/",
+   "theme": "culture"
   },
   {
    "year": 2023,
@@ -1646,7 +1851,8 @@
    "term": "beige flag",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2023/"
+   "source": "https://languages.oup.com/word-of-the-year/2023/",
+   "theme": "culture"
   },
   {
    "year": 2023,
@@ -1654,7 +1860,8 @@
    "term": "de-influencing",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2023/"
+   "source": "https://languages.oup.com/word-of-the-year/2023/",
+   "theme": "tech"
   },
   {
    "year": 2023,
@@ -1662,7 +1869,8 @@
    "term": "heat dome",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2023/"
+   "source": "https://languages.oup.com/word-of-the-year/2023/",
+   "theme": "environment"
   },
   {
    "year": 2023,
@@ -1670,7 +1878,8 @@
    "term": "parasocial",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2023/"
+   "source": "https://languages.oup.com/word-of-the-year/2023/",
+   "theme": "culture"
   },
   {
    "year": 2023,
@@ -1678,7 +1887,8 @@
    "term": "prompt",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2023/"
+   "source": "https://languages.oup.com/word-of-the-year/2023/",
+   "theme": "tech"
   },
   {
    "year": 2023,
@@ -1686,7 +1896,8 @@
    "term": "situationship",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2023/"
+   "source": "https://languages.oup.com/word-of-the-year/2023/",
+   "theme": "culture"
   },
   {
    "year": 2023,
@@ -1694,7 +1905,8 @@
    "term": "Swiftie",
    "status": "shortlist",
    "verified": true,
-   "source": "https://languages.oup.com/word-of-the-year/2023/"
+   "source": "https://languages.oup.com/word-of-the-year/2023/",
+   "theme": "culture"
   },
   {
    "year": 2024,
@@ -1702,7 +1914,8 @@
    "term": "brain rot",
    "status": "winner",
    "verified": true,
-   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/",
+   "theme": "tech"
   },
   {
    "year": 2024,
@@ -1710,7 +1923,8 @@
    "term": "demure",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/",
+   "theme": "culture"
   },
   {
    "year": 2024,
@@ -1718,7 +1932,8 @@
    "term": "dynamic pricing",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/",
+   "theme": "economy"
   },
   {
    "year": 2024,
@@ -1726,7 +1941,8 @@
    "term": "lore",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/",
+   "theme": "culture"
   },
   {
    "year": 2024,
@@ -1734,7 +1950,8 @@
    "term": "romantasy",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/",
+   "theme": "culture"
   },
   {
    "year": 2024,
@@ -1742,7 +1959,8 @@
    "term": "slop",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/",
+   "theme": "tech"
   },
   {
    "year": 2025,
@@ -1750,7 +1968,8 @@
    "term": "rage bait",
    "status": "winner",
    "verified": true,
-   "source": "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/"
+   "source": "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/",
+   "theme": "tech"
   },
   {
    "year": 2025,
@@ -1758,7 +1977,8 @@
    "term": "aura farming",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/"
+   "source": "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/",
+   "theme": "culture"
   },
   {
    "year": 2025,
@@ -1766,7 +1986,8 @@
    "term": "biohack",
    "status": "shortlist",
    "verified": true,
-   "source": "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/"
+   "source": "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/",
+   "theme": "health"
   },
   {
    "year": 2026,
@@ -1774,7 +1995,8 @@
    "term": "slopaganda",
    "status": "winner",
    "verified": true,
-   "source": "https://corp.oup.com/word-of-the-year/"
+   "source": "https://corp.oup.com/word-of-the-year/",
+   "theme": "tech"
   },
   {
    "year": 2026,
@@ -1782,7 +2004,8 @@
    "term": "doomerism",
    "status": "shortlist",
    "verified": true,
-   "source": "https://corp.oup.com/word-of-the-year/"
+   "source": "https://corp.oup.com/word-of-the-year/",
+   "theme": "health"
   },
   {
    "year": 2026,
@@ -1790,7 +2013,8 @@
    "term": "microdrama",
    "status": "shortlist",
    "verified": true,
-   "source": "https://corp.oup.com/word-of-the-year/"
+   "source": "https://corp.oup.com/word-of-the-year/",
+   "theme": "culture"
   },
   {
    "year": 2026,
@@ -1798,7 +2022,8 @@
    "term": "post-literate",
    "status": "shortlist",
    "verified": true,
-   "source": "https://corp.oup.com/word-of-the-year/"
+   "source": "https://corp.oup.com/word-of-the-year/",
+   "theme": "politics"
   }
  ],
  "coverage": [
@@ -2090,6 +2315,317 @@
    "sources": [
     "https://corp.oup.com/word-of-the-year/"
    ]
+  }
+ ],
+ "themeLabels": {
+  "tech": "Tech & internet",
+  "politics": "Politics & society",
+  "economy": "Money & work",
+  "environment": "Environment",
+  "health": "Health & science",
+  "culture": "Slang, culture & lifestyle"
+ },
+ "themeRules": "Assigned by hand, one theme per word, by what the word is about in the sense Oxford listed. A word about online behaviour is tech; a word about climate, food miles or fuel use is environment; a word with no stronger subject is slang, culture & lifestyle.",
+ "firstUse": [
+  {
+   "term": "podcast",
+   "year": 2004,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2005,
+   "status": "winner",
+   "source": "https://corp.oup.com/feature/oxford-word-of-the-year-defining-the-past-20-years/"
+  },
+  {
+   "term": "locavore",
+   "year": 2005,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2007,
+   "status": "winner",
+   "source": "https://blog.oup.com/2007/11/locavore/"
+  },
+  {
+   "term": "hypermiling",
+   "year": 2004,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2008,
+   "status": "winner",
+   "source": "https://blog.oup.com/2008/11/hypermiling/"
+  },
+  {
+   "term": "credit crunch",
+   "year": 1960,
+   "precision": "decade",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2008,
+   "status": "winner",
+   "source": "https://blog.oup.com/2008/10/woty_uk/"
+  },
+  {
+   "term": "bankster",
+   "year": 1930,
+   "precision": "decade",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2010,
+   "status": "shortlist",
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "term": "webisode",
+   "year": 1990,
+   "precision": "decade",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2010,
+   "status": "shortlist",
+   "source": "https://blog.oup.com/2010/11/refudiate-2/"
+  },
+  {
+   "term": "GIF",
+   "year": 1987,
+   "precision": "year",
+   "note": "noun; the winning verb sense is newer",
+   "olderSense": true,
+   "listYear": 2012,
+   "status": "winner",
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/"
+  },
+  {
+   "term": "medal",
+   "year": 1960,
+   "precision": "decade",
+   "note": "sporting verb sense",
+   "olderSense": false,
+   "listYear": 2012,
+   "status": "shortlist",
+   "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/"
+  },
+  {
+   "term": "selfie",
+   "year": 2002,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2013,
+   "status": "winner",
+   "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/"
+  },
+  {
+   "term": "binge-watch",
+   "year": 1990,
+   "precision": "decade",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2013,
+   "status": "shortlist",
+   "source": "https://web.archive.org/web/20131122190008id_/http://blog.oxforddictionaries.com:80/2013/11/word-of-the-year-runners-up"
+  },
+  {
+   "term": "twerk",
+   "year": 1990,
+   "precision": "decade",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2013,
+   "status": "shortlist",
+   "source": "https://web.archive.org/web/20131122190008id_/http://blog.oxforddictionaries.com:80/2013/11/word-of-the-year-runners-up"
+  },
+  {
+   "term": "bitcoin",
+   "year": 2008,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2013,
+   "status": "shortlist",
+   "source": "https://web.archive.org/web/20131122190008id_/http://blog.oxforddictionaries.com:80/2013/11/word-of-the-year-runners-up"
+  },
+  {
+   "term": "vape",
+   "year": 1983,
+   "precision": "year",
+   "note": "first known use, as vaping",
+   "olderSense": false,
+   "listYear": 2014,
+   "status": "winner",
+   "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/"
+  },
+  {
+   "term": "post-truth",
+   "year": 1992,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2016,
+   "status": "winner",
+   "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/"
+  },
+  {
+   "term": "youthquake",
+   "year": 1965,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2017,
+   "status": "winner",
+   "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017"
+  },
+  {
+   "term": "kompromat",
+   "year": 1990,
+   "precision": "decade",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2017,
+   "status": "shortlist",
+   "source": "https://web.archive.org/web/20171215062054id_/https://en.oxforddictionaries.com/word-of-the-year/shortlist-2017"
+  },
+  {
+   "term": "white fragility",
+   "year": 2011,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2017,
+   "status": "shortlist",
+   "source": "https://web.archive.org/web/20171215062054id_/https://en.oxforddictionaries.com/word-of-the-year/shortlist-2017"
+  },
+  {
+   "term": "cakeism",
+   "year": 2017,
+   "precision": "year",
+   "note": "first claimed use in this sense",
+   "olderSense": false,
+   "listYear": 2018,
+   "status": "shortlist",
+   "source": "https://web.archive.org/web/20181118014105id_/https://en.oxforddictionaries.com/word-of-the-year/shortlist-2018"
+  },
+  {
+   "term": "orbiting",
+   "year": 2018,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2018,
+   "status": "shortlist",
+   "source": "https://web.archive.org/web/20181118014105id_/https://en.oxforddictionaries.com/word-of-the-year/shortlist-2018"
+  },
+  {
+   "term": "toxic",
+   "year": 1650,
+   "precision": "century",
+   "note": "the literal sense, poisonous",
+   "olderSense": true,
+   "listYear": 2018,
+   "status": "winner",
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018"
+  },
+  {
+   "term": "goblin mode",
+   "year": 2009,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2022,
+   "status": "winner",
+   "source": "https://languages.oup.com/word-of-the-year/2022/"
+  },
+  {
+   "term": "metaverse",
+   "year": 1992,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2022,
+   "status": "shortlist",
+   "source": "https://languages.oup.com/word-of-the-year/2022/"
+  },
+  {
+   "term": "brain rot",
+   "year": 1854,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2024,
+   "status": "winner",
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "term": "dynamic pricing",
+   "year": 1927,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2024,
+   "status": "shortlist",
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "term": "romantasy",
+   "year": 2008,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2024,
+   "status": "shortlist",
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "term": "slop",
+   "year": 1850,
+   "precision": "century",
+   "note": "older sense: sentimental or rubbish writing",
+   "olderSense": true,
+   "listYear": 2024,
+   "status": "shortlist",
+   "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "term": "rage bait",
+   "year": 2002,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2025,
+   "status": "winner",
+   "source": "https://corp.oup.com/news/the-oxford-word-of-the-year-2025-is-rage-bait/"
+  },
+  {
+   "term": "aura farming",
+   "year": 2023,
+   "precision": "year",
+   "note": null,
+   "olderSense": false,
+   "listYear": 2025,
+   "status": "shortlist",
+   "source": "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "term": "post-literate",
+   "year": 1940,
+   "precision": "decade",
+   "note": "in an earlier sense",
+   "olderSense": true,
+   "listYear": 2026,
+   "status": "shortlist",
+   "source": "https://corp.oup.com/word-of-the-year/"
+  },
+  {
+   "term": "slopaganda",
+   "year": 1925,
+   "precision": "year",
+   "note": "unrelated earlier coinages; the AI sense dates from 2024",
+   "olderSense": true,
+   "listYear": 2026,
+   "status": "winner",
+   "source": "https://corp.oup.com/word-of-the-year/"
   }
  ]
 }

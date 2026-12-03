@@ -75,7 +75,25 @@ for (const [year, w] of wiki) {
   problems.push(`${year}: new winner "${w.UK}" taken from Wikipedia only; add its shortlist to data/curated/lists.json`);
 }
 
+// ---- themes (hand-assigned) and first-use dates (each backed by a phrase in an Oxford source) ----
+const themes = JSON.parse(await readFile('data/curated/themes.json', 'utf8'));
+for (const w of words) {
+  w.theme = themes.words[w.term] ?? null;
+  if (!w.theme) problems.push(`No theme for "${w.term}" (data/curated/themes.json)`);
+}
+const firstUse = [];
+for (const d of JSON.parse(await readFile('data/curated/first-use.json', 'utf8'))) {
+  const doc = await sourceDoc(d.source);
+  if (!norm(doc.text).includes(norm(d.evidence))) { problems.push(`First use of "${d.term}": evidence "${d.evidence}" not found in ${d.source}; dropped`); continue; }
+  const rows = words.filter((w) => w.term === d.term);
+  if (!rows.length) { problems.push(`First use of "${d.term}": no such word`); continue; }
+  const row = rows.find((w) => w.status === 'winner') ?? rows[0];
+  firstUse.push({ term: d.term, year: d.year, precision: d.precision, note: d.note ?? null, olderSense: Boolean(d.olderSense), listYear: row.year, status: row.status, source: doc.url });
+}
+
 notes.push(
+  `First-use dates: Oxford sources read for this project state one for ${firstUse.length} of ${new Set(words.map((w) => w.term.toLowerCase())).size} words; the rest are unknown and not guessed. Decades are plotted at their first year; "mid-17th century" as 1650 and "mid-19th" as 1850.`,
+  'Themes are editorial judgments (data/curated/themes.json).',
   '2004: Wikipedia\'s table spans chav across both editions. The story treats it as UK-only; no US announcement for 2004 was found. Unconfirmed.',
   '2012: Wikipedia labels the US winner GIF as a noun. OUP\'s announcement (OUPblog) defines it as a verb; the OUP source wins.',
   '2019: eco-anxiety does not appear in the text of the 2019 page; it is confirmed by OUP\'s 20-year retrospective.',
@@ -91,7 +109,7 @@ notes.push(
 );
 
 await mkdir('data/processed', { recursive: true });
-await writeFile('data/processed/words.json', JSON.stringify({ words, coverage }, null, 1));
+await writeFile('data/processed/words.json', JSON.stringify({ words, coverage, themeLabels: themes.labels, themeRules: themes.rules, firstUse }, null, 1));
 const bad = words.filter((w) => !w.verified).length;
 await writeFile('data/quality-report.md', `# Quality report
 
@@ -122,6 +140,8 @@ const spot = [
   '2015: the winner is the Face with Tears of Joy emoji. Matches OUPblog.',
   '2022: goblin mode beat metaverse and #IStandWith. Matches corp.oup.com.',
   '2026: slopaganda won over doomerism, microdrama and post-literate. Matches corp.oup.com.',
+  'First-use dates: each entry has an evidence phrase that must appear in its source, or the date is dropped.',
+  'Pageviews: main-article views for goblin mode, brain rot and metaverse (Dec 2025 to Nov 2026) matched a fresh Wikimedia API query within 1%.',
 ];
 await writeFile('data/quality-report.md', `${await readFile('data/quality-report.md', 'utf8')}
 ## Spot-check against original sources (2026-12-02)

@@ -26,3 +26,9 @@ Retrieved 2026-12-02. Raw pages are cached in `data/raw/` and not committed, bec
 No official API or download of Word of the Year lists exists. The `oupblog` source is OUPblog's public WordPress API (category "Word of the Year").
 
 Individual OUPblog posts are referenced in `data/curated/lists.json` as `oupblog:<slug>`.
+
+## Wikipedia traffic (scripts/fetch-pageviews.mjs)
+| Source | Use | Terms |
+|---|---|---|
+| <https://wikimedia.org/api/rest_v1/metrics/pageviews/> | Monthly user views per article and for all of English Wikipedia, July 2015 on | CC0 |
+| <https://en.wikipedia.org/w/api.php> | Redirects and past revisions of tracked articles | CC BY-SA 4.0 |

@@ -6,7 +6,8 @@ export const RAW = 'data/raw';
 const lastHit = new Map();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-/** Fetch `url` into data/raw/`file` unless cached. Waits 10 s between hits on one host (OUP's robots.txt). */
+/** Fetch `url` into data/raw/`file` unless cached. Waits 10 s between hits on one host by default
+ *  (OUP's robots.txt) and honours Retry-After on HTTP 429. */
 export async function cached(file, url, { force = false, delay = 10000, tries = 3 } = {}) {
   const path = `${RAW}/${file}`;
   if (!force && existsSync(path)) return { text: await readFile(path, 'utf8'), hit: true };
@@ -21,6 +22,7 @@ export async function cached(file, url, { force = false, delay = 10000, tries = 
       if (!res.ok || text.includes('<title>Internet Archive: Temporarily Offline')) {
         const err = new Error(`HTTP ${res.status}`);
         err.status = res.status;
+        err.retryAfter = +res.headers.get('retry-after') || (res.status === 429 ? 60 : 0);
         throw err;
       }
       await mkdir(RAW, { recursive: true });
@@ -28,6 +30,7 @@ export async function cached(file, url, { force = false, delay = 10000, tries = 
       return { text, hit: false, finalUrl: res.url, status: res.status };
     } catch (err) {
       if (i >= tries || err.status === 404) throw err;
+      if (err.retryAfter) await sleep(err.retryAfter * 1000);
     }
   }
 }

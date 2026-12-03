@@ -19,4 +19,12 @@ One entry per year and edition: `year`, `edition` (`UK`, `US`, `Joint`), `source
 ## data/findings.json
 Output of `npm run findings`; the only input to captions.
 
-Definitions, first-use dates and themes are added with the charts that need them.
+`words[]` also has `theme`. The file also holds `themeLabels`, `themeRules` and `firstUse[]` (`term`, `year`, `precision`, `note`, `olderSense`, `listYear`, `status`, `source`).
+
+## Other curated files
+- `themes.json`: one theme per word, with the rule used.
+- `first-use.json`: date, precision (`year`, `decade`, `century`) and an `evidence` phrase that must appear in the source.
+- `articles.json`: the English Wikipedia article tracked for a word.
+
+## data/processed/pageviews.json
+`through` (last complete month), `total` (all English Wikipedia user views by `YYYYMM`), and per word: `title`, `redirects` (count), `months` (article plus whole-article redirects), `mainMonths`, `articleMonths` (listing-year months that began with a real article).

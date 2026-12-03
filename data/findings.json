@@ -1,5 +1,1100 @@
 {
- "generated": "2026-12-02",
+ "themes": {
+  "eras": [
+   {
+    "label": "2004–2009",
+    "total": 77,
+    "counts": {
+     "tech": 17,
+     "politics": 7,
+     "economy": 7,
+     "environment": 13,
+     "health": 8,
+     "culture": 25
+    },
+    "shares": {
+     "tech": 22.1,
+     "politics": 9.1,
+     "economy": 9.1,
+     "environment": 16.9,
+     "health": 10.4,
+     "culture": 32.5
+    }
+   },
+   {
+    "label": "2010–2019",
+    "total": 112,
+    "counts": {
+     "tech": 26,
+     "politics": 29,
+     "economy": 9,
+     "environment": 18,
+     "health": 2,
+     "culture": 28
+    },
+    "shares": {
+     "tech": 23.2,
+     "politics": 25.9,
+     "economy": 8,
+     "environment": 16.1,
+     "health": 1.8,
+     "culture": 25
+    }
+   },
+   {
+    "label": "2020–2026",
+    "total": 25,
+    "counts": {
+     "tech": 8,
+     "politics": 1,
+     "economy": 1,
+     "environment": 1,
+     "health": 3,
+     "culture": 11
+    },
+    "shares": {
+     "tech": 32,
+     "politics": 4,
+     "economy": 4,
+     "environment": 4,
+     "health": 12,
+     "culture": 44
+    }
+   }
+  ],
+  "change": [
+   {
+    "theme": "culture",
+    "from": 32.5,
+    "to": 44,
+    "delta": 11.5
+   },
+   {
+    "theme": "tech",
+    "from": 22.1,
+    "to": 32,
+    "delta": 9.9
+   },
+   {
+    "theme": "health",
+    "from": 10.4,
+    "to": 12,
+    "delta": 1.6
+   },
+   {
+    "theme": "politics",
+    "from": 9.1,
+    "to": 4,
+    "delta": -5.1
+   },
+   {
+    "theme": "economy",
+    "from": 9.1,
+    "to": 4,
+    "delta": -5.1
+   },
+   {
+    "theme": "environment",
+    "from": 16.9,
+    "to": 4,
+    "delta": -12.9
+   }
+  ],
+  "topFirst": "culture",
+  "topLast": "culture",
+  "winnerThemes": {
+   "tech": 8,
+   "politics": 5,
+   "economy": 2,
+   "environment": 5,
+   "health": 1,
+   "culture": 8
+  },
+  "winnerCount": 29,
+  "topWinner": "tech"
+ },
+ "age": {
+  "words": [
+   {
+    "term": "toxic",
+    "year": 1650,
+    "precision": "century",
+    "note": "the literal sense, poisonous",
+    "olderSense": true,
+    "listYear": 2018,
+    "status": "winner",
+    "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+    "age": 368
+   },
+   {
+    "term": "slop",
+    "year": 1850,
+    "precision": "century",
+    "note": "older sense: sentimental or rubbish writing",
+    "olderSense": true,
+    "listYear": 2024,
+    "status": "shortlist",
+    "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/",
+    "age": 174
+   },
+   {
+    "term": "brain rot",
+    "year": 1854,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2024,
+    "status": "winner",
+    "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/",
+    "age": 170
+   },
+   {
+    "term": "slopaganda",
+    "year": 1925,
+    "precision": "year",
+    "note": "unrelated earlier coinages; the AI sense dates from 2024",
+    "olderSense": true,
+    "listYear": 2026,
+    "status": "winner",
+    "source": "https://corp.oup.com/word-of-the-year/",
+    "age": 101
+   },
+   {
+    "term": "dynamic pricing",
+    "year": 1927,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2024,
+    "status": "shortlist",
+    "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/",
+    "age": 97
+   },
+   {
+    "term": "post-literate",
+    "year": 1940,
+    "precision": "decade",
+    "note": "in an earlier sense",
+    "olderSense": true,
+    "listYear": 2026,
+    "status": "shortlist",
+    "source": "https://corp.oup.com/word-of-the-year/",
+    "age": 86
+   },
+   {
+    "term": "bankster",
+    "year": 1930,
+    "precision": "decade",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2010,
+    "status": "shortlist",
+    "source": "https://blog.oup.com/2010/11/refudiate-2/",
+    "age": 80
+   },
+   {
+    "term": "medal",
+    "year": 1960,
+    "precision": "decade",
+    "note": "sporting verb sense",
+    "olderSense": false,
+    "listYear": 2012,
+    "status": "shortlist",
+    "source": "https://blog.oup.com/2012/11/oxford-dictionaries-uk-word-of-the-year-2012-omnishambles/",
+    "age": 52
+   },
+   {
+    "term": "youthquake",
+    "year": 1965,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2017,
+    "status": "winner",
+    "source": "https://web.archive.org/web/20181110131307id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2017",
+    "age": 52
+   },
+   {
+    "term": "credit crunch",
+    "year": 1960,
+    "precision": "decade",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2008,
+    "status": "winner",
+    "source": "https://blog.oup.com/2008/10/woty_uk/",
+    "age": 48
+   },
+   {
+    "term": "vape",
+    "year": 1983,
+    "precision": "year",
+    "note": "first known use, as vaping",
+    "olderSense": false,
+    "listYear": 2014,
+    "status": "winner",
+    "source": "https://blog.oup.com/2014/11/oxford-dictionaries-word-of-the-year-vape/",
+    "age": 31
+   },
+   {
+    "term": "metaverse",
+    "year": 1992,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2022,
+    "status": "shortlist",
+    "source": "https://languages.oup.com/word-of-the-year/2022/",
+    "age": 30
+   },
+   {
+    "term": "kompromat",
+    "year": 1990,
+    "precision": "decade",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2017,
+    "status": "shortlist",
+    "source": "https://web.archive.org/web/20171215062054id_/https://en.oxforddictionaries.com/word-of-the-year/shortlist-2017",
+    "age": 27
+   },
+   {
+    "term": "GIF",
+    "year": 1987,
+    "precision": "year",
+    "note": "noun; the winning verb sense is newer",
+    "olderSense": true,
+    "listYear": 2012,
+    "status": "winner",
+    "source": "https://blog.oup.com/2012/11/oxford-dictionaries-usa-word-of-the-year-2012-gif/",
+    "age": 25
+   },
+   {
+    "term": "post-truth",
+    "year": 1992,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2016,
+    "status": "winner",
+    "source": "https://blog.oup.com/2016/11/word-of-the-year-2016-post-truth/",
+    "age": 24
+   },
+   {
+    "term": "binge-watch",
+    "year": 1990,
+    "precision": "decade",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2013,
+    "status": "shortlist",
+    "source": "https://web.archive.org/web/20131122190008id_/http://blog.oxforddictionaries.com:80/2013/11/word-of-the-year-runners-up",
+    "age": 23
+   },
+   {
+    "term": "twerk",
+    "year": 1990,
+    "precision": "decade",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2013,
+    "status": "shortlist",
+    "source": "https://web.archive.org/web/20131122190008id_/http://blog.oxforddictionaries.com:80/2013/11/word-of-the-year-runners-up",
+    "age": 23
+   },
+   {
+    "term": "rage bait",
+    "year": 2002,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2025,
+    "status": "winner",
+    "source": "https://corp.oup.com/news/the-oxford-word-of-the-year-2025-is-rage-bait/",
+    "age": 23
+   },
+   {
+    "term": "webisode",
+    "year": 1990,
+    "precision": "decade",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2010,
+    "status": "shortlist",
+    "source": "https://blog.oup.com/2010/11/refudiate-2/",
+    "age": 20
+   },
+   {
+    "term": "romantasy",
+    "year": 2008,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2024,
+    "status": "shortlist",
+    "source": "https://web.archive.org/web/20241215id_/https://corp.oup.com/word-of-the-year/",
+    "age": 16
+   },
+   {
+    "term": "goblin mode",
+    "year": 2009,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2022,
+    "status": "winner",
+    "source": "https://languages.oup.com/word-of-the-year/2022/",
+    "age": 13
+   },
+   {
+    "term": "selfie",
+    "year": 2002,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2013,
+    "status": "winner",
+    "source": "https://blog.oup.com/2013/11/oxford-dictionaries-word-of-the-year-2013-selfie/",
+    "age": 11
+   },
+   {
+    "term": "white fragility",
+    "year": 2011,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2017,
+    "status": "shortlist",
+    "source": "https://web.archive.org/web/20171215062054id_/https://en.oxforddictionaries.com/word-of-the-year/shortlist-2017",
+    "age": 6
+   },
+   {
+    "term": "bitcoin",
+    "year": 2008,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2013,
+    "status": "shortlist",
+    "source": "https://web.archive.org/web/20131122190008id_/http://blog.oxforddictionaries.com:80/2013/11/word-of-the-year-runners-up",
+    "age": 5
+   },
+   {
+    "term": "hypermiling",
+    "year": 2004,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2008,
+    "status": "winner",
+    "source": "https://blog.oup.com/2008/11/hypermiling/",
+    "age": 4
+   },
+   {
+    "term": "locavore",
+    "year": 2005,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2007,
+    "status": "winner",
+    "source": "https://blog.oup.com/2007/11/locavore/",
+    "age": 2
+   },
+   {
+    "term": "aura farming",
+    "year": 2023,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2025,
+    "status": "shortlist",
+    "source": "https://web.archive.org/web/20251215id_/https://corp.oup.com/word-of-the-year/",
+    "age": 2
+   },
+   {
+    "term": "podcast",
+    "year": 2004,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2005,
+    "status": "winner",
+    "source": "https://corp.oup.com/feature/oxford-word-of-the-year-defining-the-past-20-years/",
+    "age": 1
+   },
+   {
+    "term": "cakeism",
+    "year": 2017,
+    "precision": "year",
+    "note": "first claimed use in this sense",
+    "olderSense": false,
+    "listYear": 2018,
+    "status": "shortlist",
+    "source": "https://web.archive.org/web/20181118014105id_/https://en.oxforddictionaries.com/word-of-the-year/shortlist-2018",
+    "age": 1
+   },
+   {
+    "term": "orbiting",
+    "year": 2018,
+    "precision": "year",
+    "note": null,
+    "olderSense": false,
+    "listYear": 2018,
+    "status": "shortlist",
+    "source": "https://web.archive.org/web/20181118014105id_/https://en.oxforddictionaries.com/word-of-the-year/shortlist-2018",
+    "age": 0
+   }
+  ],
+  "known": 30,
+  "total": 213,
+  "median": 23.5,
+  "tenPlus": 22,
+  "twoOrLess": 5,
+  "oldest": {
+   "term": "toxic",
+   "year": 1650,
+   "precision": "century",
+   "note": "the literal sense, poisonous",
+   "olderSense": true,
+   "listYear": 2018,
+   "status": "winner",
+   "source": "https://web.archive.org/web/2019id_/https://en.oxforddictionaries.com/word-of-the-year/word-of-the-year-2018",
+   "age": 368
+  },
+  "tenPlusOlderSense": 5,
+  "winnersKnown": 14,
+  "winnersMedian": 24.5
+ },
+ "editions": {
+  "years": [
+   {
+    "year": 2005,
+    "uk": {
+     "term": "sudoku",
+     "theme": "culture",
+     "coverage": "missing",
+     "size": 1
+    },
+    "us": {
+     "term": "podcast",
+     "theme": "tech",
+     "coverage": "complete",
+     "size": 12
+    },
+    "same": false,
+    "shared": [
+     "sudoku"
+    ],
+    "bothComplete": false
+   },
+   {
+    "year": 2006,
+    "uk": {
+     "term": "bovvered",
+     "theme": "culture",
+     "coverage": "partial",
+     "size": 6
+    },
+    "us": {
+     "term": "carbon neutral",
+     "theme": "environment",
+     "coverage": "complete",
+     "size": 10
+    },
+    "same": false,
+    "shared": [],
+    "bothComplete": false
+   },
+   {
+    "year": 2007,
+    "uk": {
+     "term": "carbon footprint",
+     "theme": "environment",
+     "coverage": "missing",
+     "size": 1
+    },
+    "us": {
+     "term": "locavore",
+     "theme": "environment",
+     "coverage": "complete",
+     "size": 12
+    },
+    "same": false,
+    "shared": [],
+    "bothComplete": false
+   },
+   {
+    "year": 2008,
+    "uk": {
+     "term": "credit crunch",
+     "theme": "economy",
+     "coverage": "missing",
+     "size": 1
+    },
+    "us": {
+     "term": "hypermiling",
+     "theme": "environment",
+     "coverage": "complete",
+     "size": 14
+    },
+    "same": false,
+    "shared": [],
+    "bothComplete": false
+   },
+   {
+    "year": 2009,
+    "uk": {
+     "term": "simples",
+     "theme": "culture",
+     "coverage": "missing",
+     "size": 1
+    },
+    "us": {
+     "term": "unfriend",
+     "theme": "tech",
+     "coverage": "complete",
+     "size": 19
+    },
+    "same": false,
+    "shared": [],
+    "bothComplete": false
+   },
+   {
+    "year": 2010,
+    "uk": {
+     "term": "big society",
+     "theme": "politics",
+     "coverage": "complete",
+     "size": 13
+    },
+    "us": {
+     "term": "refudiate",
+     "theme": "politics",
+     "coverage": "complete",
+     "size": 11
+    },
+    "same": false,
+    "shared": [
+     "double-dip",
+     "Tea Party",
+     "top kill",
+     "vuvuzela"
+    ],
+    "bothComplete": true
+   },
+   {
+    "year": 2011,
+    "uk": {
+     "term": "squeezed middle",
+     "theme": "economy",
+     "coverage": "partial",
+     "size": 6
+    },
+    "us": {
+     "term": "squeezed middle",
+     "theme": "economy",
+     "coverage": "complete",
+     "size": 11
+    },
+    "same": true,
+    "shared": [
+     "squeezed middle",
+     "Arab Spring",
+     "bunga bunga",
+     "Occupy"
+    ],
+    "bothComplete": false
+   },
+   {
+    "year": 2012,
+    "uk": {
+     "term": "omnishambles",
+     "theme": "politics",
+     "coverage": "partial",
+     "size": 10
+    },
+    "us": {
+     "term": "GIF",
+     "theme": "tech",
+     "coverage": "complete",
+     "size": 8
+    },
+    "same": false,
+    "shared": [
+     "Eurogeddon",
+     "YOLO"
+    ],
+    "bothComplete": false
+   }
+  ],
+  "from": 2005,
+  "to": 2012,
+  "total": 8,
+  "differed": 7,
+  "agreed": [
+   2011
+  ],
+  "compare": {
+   "year": 2010,
+   "shared": [
+    "double-dip",
+    "vuvuzela",
+    "Tea Party",
+    "top kill"
+   ],
+   "ukOnly": [
+    "big society",
+    "preloading",
+    "upcycling",
+    "woot",
+    "Los 33",
+    "showmance",
+    "clickjacking",
+    "tweeps",
+    "Boris bike"
+   ],
+   "usOnly": [
+    "refudiate",
+    "bankster",
+    "crowdsourcing",
+    "gleek",
+    "nom nom",
+    "retweet",
+    "webisode"
+   ]
+  }
+ },
+ "lasting": {
+  "calmCheck": {
+   "count": 20,
+   "down": 14,
+   "medianRatio": 0.55,
+   "winners": 1,
+   "winnersDown": 1
+  },
+  "words": [
+   {
+    "calmRatio": 4.969,
+    "calmMonths": 10,
+    "term": "ecocide",
+    "year": 2019,
+    "status": "shortlist",
+    "title": "Ecocide",
+    "monthsThen": 12,
+    "then": 3013,
+    "now": 12559,
+    "ratio": 4.977,
+    "rawRatio": 4.169
+   },
+   {
+    "calmRatio": 2.382,
+    "calmMonths": 10,
+    "term": "heat dome",
+    "year": 2023,
+    "status": "shortlist",
+    "title": "Heat dome",
+    "monthsThen": 12,
+    "then": 2616,
+    "now": 5765,
+    "ratio": 2.613,
+    "rawRatio": 2.204
+   },
+   {
+    "calmRatio": 1.38,
+    "calmMonths": 4,
+    "term": "Dark Web",
+    "year": 2015,
+    "status": "shortlist",
+    "title": "Dark web",
+    "monthsThen": 6,
+    "then": 259568,
+    "now": 317770,
+    "ratio": 1.45,
+    "rawRatio": 1.224
+   },
+   {
+    "calmRatio": 1.217,
+    "calmMonths": 10,
+    "term": "dynamic pricing",
+    "year": 2024,
+    "status": "shortlist",
+    "title": "Dynamic pricing",
+    "monthsThen": 12,
+    "then": 7370,
+    "now": 7884,
+    "ratio": 1.269,
+    "rawRatio": 1.07
+   },
+   {
+    "calmRatio": 1.13,
+    "calmMonths": 10,
+    "term": "chatbot",
+    "year": 2016,
+    "status": "shortlist",
+    "title": "Chatbot",
+    "monthsThen": 12,
+    "then": 24651,
+    "now": 22347,
+    "ratio": 1.093,
+    "rawRatio": 0.907
+   },
+   {
+    "calmRatio": 1.473,
+    "calmMonths": 4,
+    "term": "Milkshake Duck",
+    "year": 2017,
+    "status": "shortlist",
+    "title": "Milkshake Duck",
+    "monthsThen": 6,
+    "then": 11608,
+    "now": 10651,
+    "ratio": 1.049,
+    "rawRatio": 0.918
+   },
+   {
+    "calmRatio": 0.964,
+    "calmMonths": 10,
+    "term": "kompromat",
+    "year": 2017,
+    "status": "shortlist",
+    "title": "Kompromat",
+    "monthsThen": 12,
+    "then": 9483,
+    "now": 8264,
+    "ratio": 1.032,
+    "rawRatio": 0.871
+   },
+   {
+    "calmRatio": 0.877,
+    "calmMonths": 10,
+    "term": "parasocial",
+    "year": 2023,
+    "status": "shortlist",
+    "title": "Parasocial interaction",
+    "monthsThen": 12,
+    "then": 27577,
+    "now": 20747,
+    "ratio": 0.892,
+    "rawRatio": 0.752
+   },
+   {
+    "calmRatio": 0.597,
+    "calmMonths": 10,
+    "term": "glass cliff",
+    "year": 2016,
+    "status": "shortlist",
+    "title": "Glass cliff",
+    "monthsThen": 12,
+    "then": 10922,
+    "now": 6060,
+    "ratio": 0.669,
+    "rawRatio": 0.555
+   },
+   {
+    "calmRatio": 0.649,
+    "calmMonths": 6,
+    "term": "incel",
+    "year": 2018,
+    "status": "shortlist",
+    "title": "Incel",
+    "monthsThen": 8,
+    "then": 182137,
+    "now": 101263,
+    "ratio": 0.655,
+    "rawRatio": 0.556
+   },
+   {
+    "calmRatio": null,
+    "calmMonths": 1,
+    "term": "brain rot",
+    "year": 2024,
+    "status": "winner",
+    "title": "Brain rot",
+    "monthsThen": 3,
+    "then": 107191,
+    "now": 52142,
+    "ratio": 0.562,
+    "rawRatio": 0.486
+   },
+   {
+    "calmRatio": 0.505,
+    "calmMonths": 10,
+    "term": "climate denial",
+    "year": 2019,
+    "status": "shortlist",
+    "title": "Climate change denial",
+    "monthsThen": 12,
+    "then": 30977,
+    "now": 12576,
+    "ratio": 0.485,
+    "rawRatio": 0.406
+   },
+   {
+    "calmRatio": 0.503,
+    "calmMonths": 6,
+    "term": "eco-anxiety",
+    "year": 2019,
+    "status": "shortlist",
+    "title": "Eco-anxiety",
+    "monthsThen": 8,
+    "then": 2387,
+    "now": 891,
+    "ratio": 0.444,
+    "rawRatio": 0.373
+   },
+   {
+    "calmRatio": 0.352,
+    "calmMonths": 4,
+    "term": "ad blocker",
+    "year": 2015,
+    "status": "shortlist",
+    "title": "Ad blocking",
+    "monthsThen": 6,
+    "then": 12884,
+    "now": 3859,
+    "ratio": 0.355,
+    "rawRatio": 0.3
+   },
+   {
+    "calmRatio": 0.241,
+    "calmMonths": 10,
+    "term": "gaslighting",
+    "year": 2018,
+    "status": "shortlist",
+    "title": "Gaslighting",
+    "monthsThen": 12,
+    "then": 219101,
+    "now": 45846,
+    "ratio": 0.25,
+    "rawRatio": 0.209
+   },
+   {
+    "calmRatio": null,
+    "calmMonths": 1,
+    "term": "Swiftie",
+    "year": 2023,
+    "status": "shortlist",
+    "title": "Swifties",
+    "monthsThen": 3,
+    "then": 30554,
+    "now": 6035,
+    "ratio": 0.238,
+    "rawRatio": 0.198
+   },
+   {
+    "calmRatio": 0.226,
+    "calmMonths": 3,
+    "term": "climate crisis",
+    "year": 2019,
+    "status": "shortlist",
+    "title": "Climate crisis",
+    "monthsThen": 5,
+    "then": 7428,
+    "now": 1439,
+    "ratio": 0.232,
+    "rawRatio": 0.194
+   },
+   {
+    "calmRatio": 0.271,
+    "calmMonths": 10,
+    "term": "plant-based",
+    "year": 2019,
+    "status": "shortlist",
+    "title": "Plant-based diet",
+    "monthsThen": 12,
+    "then": 37969,
+    "now": 6231,
+    "ratio": 0.196,
+    "rawRatio": 0.164
+   },
+   {
+    "calmRatio": 0.146,
+    "calmMonths": 5,
+    "term": "climate emergency",
+    "year": 2019,
+    "status": "winner",
+    "title": "Climate emergency declaration",
+    "monthsThen": 7,
+    "then": 5724,
+    "now": 550,
+    "ratio": 0.114,
+    "rawRatio": 0.096
+   },
+   {
+    "calmRatio": 0.097,
+    "calmMonths": 10,
+    "term": "metaverse",
+    "year": 2022,
+    "status": "shortlist",
+    "title": "Metaverse",
+    "monthsThen": 12,
+    "then": 248260,
+    "now": 23057,
+    "ratio": 0.104,
+    "rawRatio": 0.093
+   },
+   {
+    "calmRatio": 0.21,
+    "calmMonths": 9,
+    "term": "alt-right",
+    "year": 2016,
+    "status": "shortlist",
+    "title": "Alt-right",
+    "monthsThen": 11,
+    "then": 282331,
+    "now": 22332,
+    "ratio": 0.095,
+    "rawRatio": 0.079
+   },
+   {
+    "calmRatio": 0.097,
+    "calmMonths": 4,
+    "term": "sharing economy",
+    "year": 2015,
+    "status": "shortlist",
+    "title": "Sharing economy",
+    "monthsThen": 6,
+    "then": 27326,
+    "now": 2163,
+    "ratio": 0.094,
+    "rawRatio": 0.079
+   },
+   {
+    "calmRatio": null,
+    "calmMonths": 1,
+    "term": "goblin mode",
+    "year": 2022,
+    "status": "winner",
+    "title": "Goblin mode",
+    "monthsThen": 3,
+    "then": 85991,
+    "now": 7019,
+    "ratio": 0.094,
+    "rawRatio": 0.082
+   }
+  ],
+  "skipped": [
+   {
+    "term": "😂",
+    "year": 2015,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "Brexit",
+    "year": 2015,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "post-truth",
+    "year": 2016,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "adulting",
+    "year": 2016,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "hygge",
+    "year": 2016,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "Latinx",
+    "year": 2016,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "woke",
+    "year": 2016,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "gorpcore",
+    "year": 2017,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "big dick energy",
+    "year": 2018,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "overtourism",
+    "year": 2018,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "climate action",
+    "year": 2019,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "flight shame",
+    "year": 2019,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "net zero",
+    "year": 2019,
+    "why": "its article existed for fewer than 3 months of that year"
+   },
+   {
+    "term": "rizz",
+    "year": 2023,
+    "why": "its article existed for fewer than 3 months of that year"
+   }
+  ],
+  "from": "202512",
+  "to": "202611",
+  "count": 23,
+  "down": 16,
+  "medianRatio": 0.48,
+  "best": {
+   "calmRatio": 4.969,
+   "calmMonths": 10,
+   "term": "ecocide",
+   "year": 2019,
+   "status": "shortlist",
+   "title": "Ecocide",
+   "monthsThen": 12,
+   "then": 3013,
+   "now": 12559,
+   "ratio": 4.977,
+   "rawRatio": 4.169
+  },
+  "worst": {
+   "calmRatio": null,
+   "calmMonths": 1,
+   "term": "goblin mode",
+   "year": 2022,
+   "status": "winner",
+   "title": "Goblin mode",
+   "monthsThen": 3,
+   "then": 85991,
+   "now": 7019,
+   "ratio": 0.094,
+   "rawRatio": 0.082
+  },
+  "winners": 3,
+  "winnersDown": 3,
+  "winnersMedian": 0.11,
+  "othersMedian": 0.57,
+  "untrackedWinners": [
+   "😂",
+   "post-truth",
+   "youthquake",
+   "toxic",
+   "vax",
+   "rizz"
+  ]
+ },
+ "quiz": {
+  "years": 20,
+  "expectedByChance": 2.7
+ },
+ "generated": "2026-12-03",
  "firstYear": 2004,
  "latestYear": 2026,
  "latestWinners": [

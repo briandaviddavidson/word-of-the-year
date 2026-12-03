@@ -2,10 +2,12 @@
   color-scheme: light dark;
   --surface: #fbf8f1; --card: #fffdf8; --ink: #1c1a16; --ink-2: #4f4a40; --muted: #6f695c; --rule: #ddd5c3;
   --winner: #b3262d; --short: #8d8574; --on-winner: #fffdf8;
+  --era-1: #86b6ef; --era-2: #2a78d6; --era-3: #104281;
 }
 @media (prefers-color-scheme: dark) {
   :root { --surface: #16140f; --card: #1e1b15; --ink: #f2ede1; --ink-2: #cbc4b3; --muted: #9d9685; --rule: #38332a;
-    --winner: #e8694f; --short: #6f6b64; --on-winner: #16140f; }
+    --winner: #e8694f; --short: #6f6b64; --on-winner: #16140f;
+    --era-1: #184f95; --era-2: #3987e5; --era-3: #b7d3f6; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--surface); color: var(--ink); font: 16px/1.55 'Libre Franklin Variable', system-ui, sans-serif; }
@@ -34,8 +36,32 @@ select { font: inherit; padding: 6px 8px; background: var(--card); color: var(--
 .note, .source { font-size: 13px; color: var(--muted); margin: 14px 0 0; }
 details { margin-top: 12px; font-size: 14px; }
 summary { cursor: pointer; color: var(--ink-2); }
-#table1 { max-height: 360px; overflow: auto; border: 1px solid var(--rule); margin-top: 8px; }
+.scroll { max-height: 360px; overflow: auto; border: 1px solid var(--rule); margin-top: 8px; }
 table { border-collapse: collapse; width: 100%; }
 th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--rule); }
 th { position: sticky; top: 0; background: var(--card); }
 footer { font-size: 13px; color: var(--muted); padding-block: 24px 48px; }
+.legend .dot { border-radius: 50%; width: 11px; height: 11px; }
+.legend .hollow { width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--ink-2); }
+.split { width: 100%; font-size: 15px; table-layout: fixed; }
+.split th:first-child, .split td:first-child { width: 3.4em; }
+.split th, .split td { padding-inline: 5px; }
+@media (max-width: 520px) { .split { font-size: 13px; } .split th:first-child, .split td:first-child { width: 3.3em; } .split .word { font-size: 15px; } }
+.split td { overflow-wrap: anywhere; }
+.split .word { font-family: 'Source Serif 4 Variable', Georgia, serif; font-size: 19px; display: block; }
+.split small { color: var(--muted); }
+.split .agree { text-align: center; background: color-mix(in srgb, var(--winner) 10%, transparent); }
+.overlap { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 16px; }
+.overlap h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 8px; }
+button { font: inherit; cursor: pointer; background: var(--card); color: var(--ink); border: 1px solid var(--rule); border-radius: 999px; padding: 8px 16px; }
+button:hover:not(:disabled) { border-color: var(--ink); }
+button:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid var(--winner); outline-offset: 2px; }
+button:disabled { cursor: default; }
+button.term { font-size: 18px; }
+button.term.win { opacity: 1; }
+button.picked:not(.win) { border: 2px dashed var(--ink); }
+.quiz-year { font: 700 34px/1.1 'Source Serif 4 Variable', Georgia, serif; margin: 0 0 10px; }
+.verdict { min-height: 1.6em; font-weight: 600; }
+h3.facet { font-size: 14px; margin: 12px 0 2px; }
+.split th:first-child, .split td:first-child { width: 3.6em; white-space: nowrap; overflow-wrap: normal; }
+@media (max-width: 520px) { .split .word { font-size: 15px; } }

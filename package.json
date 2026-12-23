@@ -2,6 +2,7 @@
   "name": "word-of-the-year",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Data story: every Oxford Word of the Year and the words it beat",
   "type": "module",
   "scripts": {

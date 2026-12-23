@@ -36,3 +36,9 @@ No API keys or environment variables are needed. The page loads Google Analytics
 Raw pages are not committed because their text is copyrighted.
 
 Independent project, not affiliated with Oxford University Press.
+
+## License
+
+- **Code** (scripts and site source): [MIT](LICENSE).
+- **Original writing, captions, charts and `data/findings.json`**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reuse with credit.
+- **Underlying data**: not relicensed. It keeps the terms of its original sources, listed in [`data/SOURCES.md`](data/SOURCES.md). Data derived from Wikipedia stays under CC BY-SA 4.0. Oxford University Press page text is copyrighted by OUP and is not redistributed.
